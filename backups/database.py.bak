@@ -1,0 +1,80 @@
+"""Database layer for trade, signal and market storage."""
+import os
+import sqlite3
+from typing import List, Dict, Any, Optional
+
+from config import DB_PATH
+
+os.makedirs(os.path.dirname(DB_PATH), exist_ok=True)
+
+
+class DatabaseManager:
+    def __init__(self, path: str = DB_PATH):
+        self.path = path
+        self.connection = sqlite3.connect(self.path, check_same_thread=False)
+        self._initialize_schema()
+
+    def _initialize_schema(self) -> None:
+        with self.connection:
+            self.connection.execute(
+                """
+                CREATE TABLE IF NOT EXISTS trades (
+                    id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    timestamp TEXT,
+                    symbol TEXT,
+                    side TEXT,
+                    qty REAL,
+                    entry_price REAL,
+                    exit_price REAL,
+                    pnl REAL,
+                    metadata TEXT
+                )
+                """
+            )
+            self.connection.execute(
+                """
+                CREATE TABLE IF NOT EXISTS signals (
+                    id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    timestamp TEXT,
+                    symbol TEXT,
+                    signal_type TEXT,
+                    score REAL,
+                    metadata TEXT
+                )
+                """
+            )
+            self.connection.execute(
+                """
+                CREATE TABLE IF NOT EXISTS market_data (
+                    id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    timestamp TEXT,
+                    symbol TEXT,
+                    price REAL,
+                    volume REAL,
+                    metadata TEXT
+                )
+                """
+            )
+
+    def insert(self, table: str, record: Dict[str, Any]) -> int:
+        keys = ", ".join(record.keys())
+        placeholders = ", ".join(["?" for _ in record])
+        sql = f"INSERT INTO {table} ({keys}) VALUES ({placeholders})"
+        values = tuple(record.values())
+        with self.connection:
+            cursor = self.connection.execute(sql, values)
+            return cursor.lastrowid
+
+    def query(self, table: str, filters: Optional[Dict[str, Any]] = None) -> List[Dict[str, Any]]:
+        sql = f"SELECT * FROM {table}"
+        params: List[Any] = []
+        if filters:
+            conditions = [f"{key} = ?" for key in filters.keys()]
+            sql += " WHERE " + " AND ".join(conditions)
+            params = list(filters.values())
+        cursor = self.connection.execute(sql, params)
+        columns = [col[0] for col in cursor.description]
+        return [dict(zip(columns, row)) for row in cursor.fetchall()]
+
+    def close(self) -> None:
+        self.connection.close()

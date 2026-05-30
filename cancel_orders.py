@@ -1,0 +1,15 @@
+import os
+from dotenv import load_dotenv
+from alpaca.trading.client import TradingClient
+
+load_dotenv()
+
+client = TradingClient(
+    os.getenv("ALPACA_API_KEY"),
+    os.getenv("ALPACA_SECRET_KEY"),
+    paper=True
+)
+
+client.cancel_orders()
+
+print("ALL OPEN ORDERS CANCELLED")

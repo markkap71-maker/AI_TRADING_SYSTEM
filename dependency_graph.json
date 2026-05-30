@@ -1,0 +1,290 @@
+{
+  "critic_adapter.py": ["database.py", "research_storage.py"],
+  "research_storage.py": ["database.py"],
+  "experiment_lab.py": ["research_storage.py", "database.py"],
+  "hermes.py": ["journal.py", "critic_adapter.py", "research_storage.py"],
+  "orchestrator.py": ["hermes.py", "critic_adapter.py", "journal.py", "analytics.py", "execution_adapter.py"],
+  "execution_adapter.py": ["journal.py", "broker_simulator.py"],
+  "analytics.py": ["database.py", "comparison_engine.py"],
+  "journal.py": ["database.py"],
+  "replay_engine.py": ["comparison_engine.py", "database.py"],
+  "database.py": [],
+  "scanner.py": [],
+  "scoring.py": [],
+  "main.py": ["orchestrator.py", "journal.py"],
+  "tests": ["critic_adapter.py", "hermes.py", "experiment_lab.py", "lifecycle_engine.py", "replay_engine.py"]
+}
+{
+  "root": "C:\\Users\\MARKK\\OneDrive\\\u05e9\u05d5\u05dc\u05d7\u05df \u05d4\u05e2\u05d1\u05d5\u05d3\u05d4\\AI_TRADING_SYSTEM",
+  "generated_at": "2026-05-29T09:32:59.587080Z",
+  "edges": [
+    {
+      "from": "analytics.py",
+      "to": "database.py"
+    },
+    {
+      "from": "analytics.py",
+      "to": "comparison_engine.py"
+    },
+    {
+      "from": "broker.py",
+      "to": "config.py"
+    },
+    {
+      "from": "comparison_engine.py",
+      "to": "database.py"
+    },
+    {
+      "from": "critic_adapter.py",
+      "to": "database.py"
+    },
+    {
+      "from": "database.py",
+      "to": "config.py"
+    },
+    {
+      "from": "execution.py",
+      "to": "config.py"
+    },
+    {
+      "from": "execution.py",
+      "to": "dataclasses.py"
+    },
+    {
+      "from": "experiment_lab.py",
+      "to": "dataclasses.py"
+    },
+    {
+      "from": "experiment_lab.py",
+      "to": "config.py"
+    },
+    {
+      "from": "hermes.py",
+      "to": "failure_intelligence.py"
+    },
+    {
+      "from": "hermes.py",
+      "to": "journal.py"
+    },
+    {
+      "from": "hermes.py",
+      "to": "critic_adapter.py"
+    },
+    {
+      "from": "hermes.py",
+      "to": "analytics.py"
+    },
+    {
+      "from": "hermes.py",
+      "to": "lifecycle_engine.py"
+    },
+    {
+      "from": "hermes.py",
+      "to": "experiment_lab.py"
+    },
+    {
+      "from": "hermes.py",
+      "to": "dataclasses.py"
+    },
+    {
+      "from": "hermes.py",
+      "to": "strategy_registry.py"
+    },
+    {
+      "from": "hermes.py",
+      "to": "knowledge_graph.py"
+    },
+    {
+      "from": "journal.py",
+      "to": "database.py"
+    },
+    {
+      "from": "journal.py",
+      "to": "dataclasses.py"
+    },
+    {
+      "from": "journal.py",
+      "to": "config.py"
+    },
+    {
+      "from": "knowledge_graph.py",
+      "to": "config.py"
+    },
+    {
+      "from": "logging_config.py",
+      "to": "config.py"
+    },
+    {
+      "from": "main.py",
+      "to": "journal.py"
+    },
+    {
+      "from": "main.py",
+      "to": "critic_adapter.py"
+    },
+    {
+      "from": "main.py",
+      "to": "orders.py"
+    },
+    {
+      "from": "main.py",
+      "to": "strategy_registry.py"
+    },
+    {
+      "from": "main.py",
+      "to": "strategy.py"
+    },
+    {
+      "from": "main.py",
+      "to": "scanner.py"
+    },
+    {
+      "from": "main.py",
+      "to": "risk_tracker.py"
+    },
+    {
+      "from": "main.py",
+      "to": "risk.py"
+    },
+    {
+      "from": "market_stream.py",
+      "to": "threading.py"
+    },
+    {
+      "from": "market_stream.py",
+      "to": "time.py"
+    },
+    {
+      "from": "market_stream.py",
+      "to": "config.py"
+    },
+    {
+      "from": "orchestrator.py",
+      "to": "dashboard.py"
+    },
+    {
+      "from": "orchestrator.py",
+      "to": "journal.py"
+    },
+    {
+      "from": "orchestrator.py",
+      "to": "analytics.py"
+    },
+    {
+      "from": "orchestrator.py",
+      "to": "scoring.py"
+    },
+    {
+      "from": "orchestrator.py",
+      "to": "execution.py"
+    },
+    {
+      "from": "orchestrator.py",
+      "to": "market_stream.py"
+    },
+    {
+      "from": "orchestrator.py",
+      "to": "risk.py"
+    },
+    {
+      "from": "orders.py",
+      "to": "config.py"
+    },
+    {
+      "from": "positions.py",
+      "to": "traceback.py"
+    },
+    {
+      "from": "replay.py",
+      "to": "time.py"
+    },
+    {
+      "from": "replay.py",
+      "to": "argparse.py"
+    },
+    {
+      "from": "replay_engine.py",
+      "to": "scoring.py"
+    },
+    {
+      "from": "replay_engine.py",
+      "to": "database.py"
+    },
+    {
+      "from": "replay_validation.py",
+      "to": "database.py"
+    },
+    {
+      "from": "replay_validation.py",
+      "to": "dataclasses.py"
+    },
+    {
+      "from": "reporting.py",
+      "to": "config.py"
+    },
+    {
+      "from": "risk_tracker.py",
+      "to": "database.py"
+    },
+    {
+      "from": "scanner.py",
+      "to": "config.py"
+    },
+    {
+      "from": "self_improve.py",
+      "to": "analytics.py"
+    },
+    {
+      "from": "self_improve.py",
+      "to": "scoring.py"
+    },
+    {
+      "from": "startup_check.py",
+      "to": "journal.py"
+    },
+    {
+      "from": "startup_check.py",
+      "to": "database.py"
+    },
+    {
+      "from": "startup_check.py",
+      "to": "analytics.py"
+    },
+    {
+      "from": "startup_check.py",
+      "to": "dataclasses.py"
+    },
+    {
+      "from": "startup_check.py",
+      "to": "config.py"
+    },
+    {
+      "from": "startup_check.py",
+      "to": "strategy_registry.py"
+    },
+    {
+      "from": "startup_check.py",
+      "to": "main.py"
+    },
+    {
+      "from": "startup_check.py",
+      "to": "risk_tracker.py"
+    },
+    {
+      "from": "strategy.py",
+      "to": "abc.py"
+    },
+    {
+      "from": "strategy.py",
+      "to": "__future__.py"
+    },
+    {
+      "from": "strategy_registry.py",
+      "to": "config.py"
+    },
+    {
+      "from": "strategy_registry.py",
+      "to": "dataclasses.py"
+    }
+  ]
+}

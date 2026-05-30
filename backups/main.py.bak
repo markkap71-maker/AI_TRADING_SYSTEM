@@ -1,0 +1,55 @@
+from typing import Dict, List
+
+from scanner import scan_symbols
+from scoring import score_candidates
+from risk import choose_quantity, allow_live_orders
+from orders import OrderExecutor
+from journal import TradeJournal
+
+
+def select_best_candidate(scored_candidates: List[Dict[str, object]]) -> Dict[str, object]:
+    return max(scored_candidates, key=lambda item: (item["score"], item["volume"], item["price"]))
+
+
+def main() -> None:
+    print("[main] Starting paper trading pipeline")
+
+    candidates = scan_symbols()
+    if not candidates:
+        print("[main] No candidates found in scanner.")
+        print("PIPELINE FINISHED")
+        return
+
+    scored = score_candidates(candidates)
+    selected = [item for item in scored if item["score"] >= 1]
+    if not selected:
+        print("[main] No candidate passed scoring threshold.")
+        print("PIPELINE FINISHED")
+        return
+
+    best = select_best_candidate(selected)
+    print(f"[main] Best candidate: {best}")
+
+    qty = choose_quantity(best["symbol"])
+    if not allow_live_orders():
+        print("[main] Confirmed paper trading mode only.")
+
+    executor = OrderExecutor()
+    order_result = executor.buy_market(best["symbol"], qty=qty)
+
+    journal = TradeJournal()
+    journal.log_trade(
+        symbol=best["symbol"],
+        side="buy",
+        qty=qty,
+        status=order_result.get("status", "unknown"),
+        order_id=order_result.get("order_id", "unknown"),
+        reason="score>=1",
+    )
+
+    print("[main] Order written to journal.")
+    print("PIPELINE FINISHED")
+
+
+if __name__ == "__main__":
+    main()

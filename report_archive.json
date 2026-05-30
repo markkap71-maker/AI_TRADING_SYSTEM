@@ -1,0 +1,4226 @@
+[
+  {
+    "report_id": "report-20260529T120512-1",
+    "created_at": "2026-05-29T12:05:12.973058",
+    "report_type": "hermes_orchestration_cycle",
+    "content": {
+      "run_id": "hermes-run-20260529T120509-7264d140",
+      "strategy": "OpeningMomentum",
+      "strategy_version": "1.0",
+      "candidate_summary": [
+        {
+          "candidate": {
+            "symbol": "AAPL",
+            "price": 312.33,
+            "volume": 1514315,
+            "timestamp": "2026-05-29T12:05:12.806157",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T12:05:12.806699"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "TSLA",
+            "price": 441.8,
+            "volume": 556293,
+            "timestamp": "2026-05-29T12:05:12.806266",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T12:05:12.817314"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "NVDA",
+            "price": 214.14,
+            "volume": 4856752,
+            "timestamp": "2026-05-29T12:05:12.806320",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T12:05:12.823481"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "MSFT",
+            "price": 431.97,
+            "volume": 1334177,
+            "timestamp": "2026-05-29T12:05:12.806368",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T12:05:12.833931"
+          },
+          "risk_allowed": false
+        }
+      ],
+      "evaluation_entries": [
+        "209aa541-9156-4a60-99c9-ba6caa5fe933",
+        "c49f9b1c-42b6-4a5e-8c15-e8514ddc0da2",
+        "a32f4b75-3e6b-4810-8d7e-ba01887a0b21",
+        "d37922f4-5163-4a72-bbc9-1c0f2167ae27"
+      ],
+      "analytics_summary": {
+        "win_rate": 0.0,
+        "profit_factor": 0.0,
+        "average_r": 0.0,
+        "expectancy": 0.0,
+        "drawdown": 0.0,
+        "sharpe": 0.0,
+        "avg_trade_duration": 0.0,
+        "capital_efficiency": 0.0
+      },
+      "critic_reviews": [
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T12:05:12.806699"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T12:05:12.817314"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T12:05:12.823481"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T12:05:12.833931"
+        }
+      ],
+      "replay_results": [
+        {
+          "label": "active_strategy_sample",
+          "passed": true,
+          "details": {
+            "trade_count": 11
+          }
+        }
+      ],
+      "experiment_results": [],
+      "report_count": 0
+    },
+    "metadata": {
+      "run_id": "hermes-run-20260529T120509-7264d140"
+    }
+  },
+  {
+    "report_id": "report-20260529T123658-2",
+    "created_at": "2026-05-29T12:36:58.285092",
+    "report_type": "hermes_orchestration_cycle",
+    "content": {
+      "run_id": "hermes-run-20260529T123657-30c18432",
+      "strategy": "OpeningMomentum",
+      "strategy_version": "1.0",
+      "candidate_summary": [
+        {
+          "candidate": {
+            "symbol": "TSLA",
+            "price": 439.13,
+            "volume": 556293,
+            "timestamp": "2026-05-29T12:36:58.253694",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T12:36:58.253795"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "NVDA",
+            "price": 214.14,
+            "volume": 4856752,
+            "timestamp": "2026-05-29T12:36:58.253725",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T12:36:58.255044"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "MSFT",
+            "price": 432.12,
+            "volume": 1334177,
+            "timestamp": "2026-05-29T12:36:58.253732",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T12:36:58.256384"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "AAPL",
+            "price": 311.55,
+            "volume": 1514315,
+            "timestamp": "2026-05-29T12:36:58.253738",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T12:36:58.258000"
+          },
+          "risk_allowed": false
+        }
+      ],
+      "evaluation_entries": [
+        "5cd11576-f045-4612-9eb5-352c3c568031",
+        "e886ec3a-f6b7-4280-a943-0c95ceadc8e5",
+        "93c812c7-5582-46d3-9245-e9275f1e04d5",
+        "99fdeb66-0ab0-4361-9310-ff87c2d1eec0"
+      ],
+      "analytics_summary": {
+        "win_rate": 0.0,
+        "profit_factor": 0.0,
+        "average_r": 0.0,
+        "expectancy": 0.0,
+        "drawdown": 0.0,
+        "sharpe": 0.0,
+        "avg_trade_duration": 0.0,
+        "capital_efficiency": 0.0
+      },
+      "critic_reviews": [
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T12:36:58.253795"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T12:36:58.255044"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T12:36:58.256384"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T12:36:58.258000"
+        }
+      ],
+      "replay_results": [
+        {
+          "label": "active_strategy_sample",
+          "passed": true,
+          "details": {
+            "trade_count": 15
+          }
+        }
+      ],
+      "experiment_results": [],
+      "report_count": 1
+    },
+    "metadata": {
+      "run_id": "hermes-run-20260529T123657-30c18432"
+    }
+  },
+  {
+    "report_id": "report-20260529T125957-3",
+    "created_at": "2026-05-29T12:59:57.791495",
+    "report_type": "hermes_orchestration_cycle",
+    "content": {
+      "run_id": "hermes-run-20260529T125957-687c9475",
+      "strategy": "OpeningMomentum",
+      "strategy_version": "1.0",
+      "candidate_summary": [
+        {
+          "candidate": {
+            "symbol": "MSFT",
+            "price": 432.63,
+            "volume": 1334177,
+            "timestamp": "2026-05-29T12:59:57.738362",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T12:59:57.738643"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "AAPL",
+            "price": 311.55,
+            "volume": 1514315,
+            "timestamp": "2026-05-29T12:59:57.738439",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T12:59:57.744252"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "TSLA",
+            "price": 439.43,
+            "volume": 556293,
+            "timestamp": "2026-05-29T12:59:57.738464",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T12:59:57.748827"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "NVDA",
+            "price": 214.8,
+            "volume": 4856752,
+            "timestamp": "2026-05-29T12:59:57.738482",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T12:59:57.754504"
+          },
+          "risk_allowed": false
+        }
+      ],
+      "evaluation_entries": [
+        "81aecec2-d3b9-430e-b0a5-b9a78afd82be",
+        "404e4551-9a64-446f-8b1c-cfe804d62081",
+        "cc72225a-0200-42a3-91fb-3bf74b8f3370",
+        "7c153151-45e3-4626-bcba-dac3eb115f91"
+      ],
+      "analytics_summary": {
+        "win_rate": 0.0,
+        "profit_factor": 0.0,
+        "average_r": 0.0,
+        "expectancy": 0.0,
+        "drawdown": 0.0,
+        "sharpe": 0.0,
+        "avg_trade_duration": 0.0,
+        "capital_efficiency": 0.0
+      },
+      "critic_reviews": [
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T12:59:57.738643"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T12:59:57.744252"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T12:59:57.748827"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T12:59:57.754504"
+        }
+      ],
+      "replay_results": [
+        {
+          "label": "active_strategy_sample",
+          "passed": true,
+          "details": {
+            "trade_count": 19
+          }
+        }
+      ],
+      "experiment_results": [],
+      "report_count": 2
+    },
+    "metadata": {
+      "run_id": "hermes-run-20260529T125957-687c9475"
+    }
+  },
+  {
+    "report_id": "report-20260529T130035-4",
+    "created_at": "2026-05-29T13:00:35.973527",
+    "report_type": "hermes_orchestration_cycle",
+    "content": {
+      "run_id": "hermes-run-20260529T130034-b23af97c",
+      "strategy": "OpeningMomentum",
+      "strategy_version": "1.0",
+      "candidate_summary": [
+        {
+          "candidate": {
+            "symbol": "TSLA",
+            "price": 439.43,
+            "volume": 556293,
+            "timestamp": "2026-05-29T13:00:35.831896",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T13:00:35.832612"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "NVDA",
+            "price": 214.8,
+            "volume": 4856752,
+            "timestamp": "2026-05-29T13:00:35.831990",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T13:00:35.849995"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "MSFT",
+            "price": 432.63,
+            "volume": 1334177,
+            "timestamp": "2026-05-29T13:00:35.832207",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T13:00:35.865226"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "AAPL",
+            "price": 311.55,
+            "volume": 1514315,
+            "timestamp": "2026-05-29T13:00:35.832381",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T13:00:35.881288"
+          },
+          "risk_allowed": false
+        }
+      ],
+      "evaluation_entries": [
+        "7e7715f9-8774-4631-b731-ac88d0ee4947",
+        "a7e923bd-ca5a-4099-a6c1-66c5e9416730",
+        "c5c80212-c635-4021-8614-22a4a7d21b4b",
+        "52df8c44-b422-4e0a-b910-a8b9779fda94"
+      ],
+      "analytics_summary": {
+        "win_rate": 0.0,
+        "profit_factor": 0.0,
+        "average_r": 0.0,
+        "expectancy": 0.0,
+        "drawdown": 0.0,
+        "sharpe": 0.0,
+        "avg_trade_duration": 0.0,
+        "capital_efficiency": 0.0
+      },
+      "critic_reviews": [
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T13:00:35.832612"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T13:00:35.849995"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T13:00:35.865226"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T13:00:35.881288"
+        }
+      ],
+      "replay_results": [
+        {
+          "label": "active_strategy_sample",
+          "passed": true,
+          "details": {
+            "trade_count": 23
+          }
+        }
+      ],
+      "experiment_results": [],
+      "report_count": 3
+    },
+    "metadata": {
+      "run_id": "hermes-run-20260529T130034-b23af97c"
+    }
+  },
+  {
+    "report_id": "report-20260529T132333-5",
+    "created_at": "2026-05-29T13:23:33.711813",
+    "report_type": "hermes_orchestration_cycle",
+    "content": {
+      "run_id": "hermes-run-20260529T132333-e081ac2e",
+      "strategy": "OpeningMomentum",
+      "strategy_version": "1.0",
+      "candidate_summary": [
+        {
+          "candidate": {
+            "symbol": "AAPL",
+            "price": 311.55,
+            "volume": 1514315,
+            "timestamp": "2026-05-29T13:23:33.687826",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T13:23:33.687907"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "TSLA",
+            "price": 440.54,
+            "volume": 556293,
+            "timestamp": "2026-05-29T13:23:33.687848",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T13:23:33.690757"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "NVDA",
+            "price": 214.8,
+            "volume": 4856752,
+            "timestamp": "2026-05-29T13:23:33.687855",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T13:23:33.693533"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "MSFT",
+            "price": 433.89,
+            "volume": 1334177,
+            "timestamp": "2026-05-29T13:23:33.687860",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T13:23:33.696015"
+          },
+          "risk_allowed": false
+        }
+      ],
+      "evaluation_entries": [
+        "dummy-trade-id",
+        "dummy-trade-id",
+        "dummy-trade-id",
+        "dummy-trade-id"
+      ],
+      "analytics_summary": {
+        "win_rate": 0.0,
+        "profit_factor": 0.0,
+        "average_r": 0.0,
+        "expectancy": 0.0,
+        "drawdown": 0.0,
+        "sharpe": 0.0,
+        "avg_trade_duration": 0.0,
+        "capital_efficiency": 0.0
+      },
+      "critic_reviews": [
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T13:23:33.687907"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T13:23:33.690757"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T13:23:33.693533"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T13:23:33.696015"
+        }
+      ],
+      "replay_results": [
+        {
+          "label": "active_strategy_sample",
+          "passed": true,
+          "details": {
+            "trade_count": 23
+          }
+        }
+      ],
+      "experiment_results": [],
+      "report_count": 4
+    },
+    "metadata": {
+      "run_id": "hermes-run-20260529T132333-e081ac2e"
+    }
+  },
+  {
+    "report_id": "report-20260529T132333-6",
+    "created_at": "2026-05-29T13:23:33.936557",
+    "report_type": "hermes_orchestration_cycle",
+    "content": {
+      "run_id": "hermes-run-20260529T132333-f7d5d650",
+      "strategy": "OpeningMomentum",
+      "strategy_version": "1.0",
+      "candidate_summary": [
+        {
+          "candidate": {
+            "symbol": "MSFT",
+            "price": 433.89,
+            "volume": 1334177,
+            "timestamp": "2026-05-29T13:23:33.873415",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T13:23:33.873567"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "AAPL",
+            "price": 311.55,
+            "volume": 1514315,
+            "timestamp": "2026-05-29T13:23:33.873456",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T13:23:33.879039"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "TSLA",
+            "price": 440.54,
+            "volume": 556293,
+            "timestamp": "2026-05-29T13:23:33.873469",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T13:23:33.882358"
+          },
+          "risk_allowed": false
+        },
+        {
+          "candidate": {
+            "symbol": "NVDA",
+            "price": 214.8,
+            "volume": 4856752,
+            "timestamp": "2026-05-29T13:23:33.873479",
+            "score": 1.0
+          },
+          "decision": "reject",
+          "critic_decision": {
+            "stage": "candidate_review",
+            "decision": "reject",
+            "rationale": "Risk check failed: pending",
+            "recommendation": "Investigate risk violations",
+            "risk_level": "high",
+            "category": "trade_decision",
+            "metadata": {
+              "risk_result": "pending"
+            },
+            "created_at": "2026-05-29T13:23:33.885363"
+          },
+          "risk_allowed": false
+        }
+      ],
+      "evaluation_entries": [
+        "eb722281-8f00-409b-8aa1-7ffe8dd6fcd7",
+        "b4093370-2a52-4f52-ae29-58c768a19e09",
+        "5ff260d8-3c73-4dcf-bddc-9d31d4d3ad3c",
+        "4bcf162b-0122-4fd1-a6cd-0aa7408b1c6b"
+      ],
+      "analytics_summary": {
+        "win_rate": 0.0,
+        "profit_factor": 0.0,
+        "average_r": 0.0,
+        "expectancy": 0.0,
+        "drawdown": 0.0,
+        "sharpe": 0.0,
+        "avg_trade_duration": 0.0,
+        "capital_efficiency": 0.0
+      },
+      "critic_reviews": [
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T13:23:33.873567"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T13:23:33.879039"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T13:23:33.882358"
+        },
+        {
+          "stage": "candidate_review",
+          "decision": "reject",
+          "rationale": "Risk check failed: pending",
+          "recommendation": "Investigate risk violations",
+          "risk_level": "high",
+          "category": "trade_decision",
+          "metadata": {
+            "risk_result": "pending"
+          },
+          "created_at": "2026-05-29T13:23:33.885363"
+        }
+      ],
+      "replay_results": [
+        {
+          "label": "active_strategy_sample",
+          "passed": true,
+          "details": {
+            "trade_count": 27
+          }
+        }
+      ],
+      "experiment_results": [],
+      "report_count": 5
+    },
+    "metadata": {
+      "run_id": "hermes-run-20260529T132333-f7d5d650"
+    }
+  },
+  {
+    "report_id": "report-20260529T133611-7",
+    "created_at": "2026-05-29T13:36:11.039132",
+    "report_type": "hermes_orchestration_cycle",
+    "content": {
+      "run_id": "hermes-run-20260529T133610-c144843b",
+      "strategy": "OpeningMomentum",
+      "strategy_version": "1.0",
+      "candidate_summary": [
+        {
+          "candidate": {
+            "symbol": "NVDA",
+            "price": 213.185,
+            "volume": 119746,
+            "timestamp": "2026-05-29T13:36:10.978573",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dummy-trade-id",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "NVDA"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "MSFT",
+            "price": 439.61,
+            "volume": 87362,
+            "timestamp": "2026-05-29T13:36:10.978667",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dummy-trade-id",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "MSFT"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "AAPL",
+            "price": 314.17,
+            "volume": 83518,
+            "timestamp": "2026-05-29T13:36:10.978697",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dummy-trade-id",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "AAPL"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "TSLA",
+            "price": 438.15,
+            "volume": 19323,
+            "timestamp": "2026-05-29T13:36:10.978717",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dummy-trade-id",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "TSLA"
+          }
+        }
+      ],
+      "evaluation_entries": [
+        "dummy-trade-id",
+        "dummy-trade-id",
+        "dummy-trade-id",
+        "dummy-trade-id"
+      ],
+      "execution_results": [
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "NVDA"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "MSFT"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "AAPL"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "TSLA"
+        }
+      ],
+      "analytics_summary": {
+        "win_rate": 0.0,
+        "profit_factor": 0.0,
+        "average_r": 0.0,
+        "expectancy": 0.0,
+        "drawdown": 0.0,
+        "sharpe": 0.0,
+        "avg_trade_duration": 0.0,
+        "capital_efficiency": 0.0
+      },
+      "critic_reviews": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "replay_results": {
+        "validation": {
+          "label": "active_strategy_sample",
+          "passed": true,
+          "details": {
+            "trade_count": 27
+          }
+        },
+        "critic_decision": {
+          "stage": "replay_review",
+          "decision": "approve",
+          "rationale": "Replay conclusions appear robust under available validation checks.",
+          "recommendation": "Accept replay findings for further validation.",
+          "risk_level": "low",
+          "category": "replay",
+          "metadata": {
+            "label": "active_strategy_sample",
+            "issues": [],
+            "trade_count": 27
+          },
+          "created_at": "2026-05-29T13:36:10.981296"
+        }
+      },
+      "experiment_results": [],
+      "report_count": 6,
+      "lifecycle": {
+        "stage_count": 19,
+        "success_rate": 1.0,
+        "failures": 0,
+        "rejected_actions": 8,
+        "missing_data": 1,
+        "average_latency_seconds": 0.0741717666387558,
+        "current_stage": {
+          "stage_name": "HERMES_REVIEW",
+          "status": "entered",
+          "event": "entered",
+          "details": "Storing orchestration report",
+          "latency_seconds": null,
+          "failures": 0,
+          "rejected_actions": 0,
+          "missing_data": 0,
+          "timestamp": "2026-05-29T13:36:11.039081"
+        },
+        "history": [
+          {
+            "stage_name": "SCAN",
+            "status": "entered",
+            "event": "entered",
+            "details": "Starting symbol scan",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:10.371205"
+          },
+          {
+            "stage_name": "SCAN",
+            "status": "pass",
+            "event": "completed",
+            "details": "Symbol scan complete",
+            "latency_seconds": 0.6075487998314202,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:10.978777"
+          },
+          {
+            "stage_name": "SCORE",
+            "status": "entered",
+            "event": "entered",
+            "details": "Scoring candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:10.978791"
+          },
+          {
+            "stage_name": "SCORE",
+            "status": "pass",
+            "event": "completed",
+            "details": "Candidate scoring complete",
+            "latency_seconds": 4.169996827840805e-05,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:10.978845"
+          },
+          {
+            "stage_name": "CRITIC",
+            "status": "entered",
+            "event": "entered",
+            "details": "Reviewing scored candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:10.978855"
+          },
+          {
+            "stage_name": "CRITIC",
+            "status": "pass",
+            "event": "completed",
+            "details": "Critic review complete",
+            "latency_seconds": 8.400063961744308e-06,
+            "failures": 0,
+            "rejected_actions": 4,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:10.978882"
+          },
+          {
+            "stage_name": "RISK",
+            "status": "entered",
+            "event": "entered",
+            "details": "Risk analysis for reviewed candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:10.978891"
+          },
+          {
+            "stage_name": "RISK",
+            "status": "pass",
+            "event": "completed",
+            "details": "Risk analysis complete",
+            "latency_seconds": 1.0899966582655907e-05,
+            "failures": 0,
+            "rejected_actions": 4,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:10.978916"
+          },
+          {
+            "stage_name": "EXECUTION",
+            "status": "entered",
+            "event": "entered",
+            "details": "Recording evaluation entries",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:10.978925"
+          },
+          {
+            "stage_name": "EXECUTION",
+            "status": "pass",
+            "event": "completed",
+            "details": "Evaluation journaling complete",
+            "latency_seconds": 4.079984501004219e-05,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:10.978978"
+          },
+          {
+            "stage_name": "SIMULATOR",
+            "status": "entered",
+            "event": "entered",
+            "details": "Simulating approved candidate execution",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:10.978988"
+          },
+          {
+            "stage_name": "SIMULATOR",
+            "status": "pass",
+            "event": "completed",
+            "details": "Simulator stage complete",
+            "latency_seconds": 1.0399846360087395e-05,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:10.979015"
+          },
+          {
+            "stage_name": "JOURNAL",
+            "status": "entered",
+            "event": "entered",
+            "details": "Verifying journal persistence",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:10.979023"
+          },
+          {
+            "stage_name": "JOURNAL",
+            "status": "pass",
+            "event": "completed",
+            "details": "Journal persistence verified",
+            "latency_seconds": 0.0007145002018660307,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 1,
+            "timestamp": "2026-05-29T13:36:10.979772"
+          },
+          {
+            "stage_name": "REPLAY",
+            "status": "entered",
+            "event": "entered",
+            "details": "Evaluating replay feedback",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:10.979794"
+          },
+          {
+            "stage_name": "REPLAY",
+            "status": "pass",
+            "event": "completed",
+            "details": "Replay feedback integrated",
+            "latency_seconds": 0.05298819998279214,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.032842"
+          },
+          {
+            "stage_name": "ANALYTICS",
+            "status": "entered",
+            "event": "entered",
+            "details": "Collecting analytics and reports",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.032869"
+          },
+          {
+            "stage_name": "ANALYTICS",
+            "status": "pass",
+            "event": "completed",
+            "details": "Analytics report generated",
+            "latency_seconds": 0.006182200042530894,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.039072"
+          },
+          {
+            "stage_name": "HERMES_REVIEW",
+            "status": "entered",
+            "event": "entered",
+            "details": "Storing orchestration report",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.039081"
+          }
+        ]
+      }
+    },
+    "metadata": {
+      "run_id": "hermes-run-20260529T133610-c144843b"
+    }
+  },
+  {
+    "report_id": "report-20260529T133611-8",
+    "created_at": "2026-05-29T13:36:11.383711",
+    "report_type": "hermes_orchestration_cycle",
+    "content": {
+      "run_id": "hermes-run-20260529T133611-97b47b32",
+      "strategy": "OpeningMomentum",
+      "strategy_version": "1.0",
+      "candidate_summary": [
+        {
+          "candidate": {
+            "symbol": "NVDA",
+            "price": 213.185,
+            "volume": 119746,
+            "timestamp": "2026-05-29T13:36:11.296891",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "bd85840f-579a-4597-8b83-9bd18e2904ba",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "NVDA"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "MSFT",
+            "price": 439.61,
+            "volume": 87362,
+            "timestamp": "2026-05-29T13:36:11.296926",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "ab342210-5746-4933-b5bb-28042701de51",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "MSFT"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "AAPL",
+            "price": 314.17,
+            "volume": 83518,
+            "timestamp": "2026-05-29T13:36:11.296937",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "e5fa0600-11ce-40a4-87ea-cc2b86387216",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "AAPL"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "TSLA",
+            "price": 438.15,
+            "volume": 19323,
+            "timestamp": "2026-05-29T13:36:11.296947",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "2ef3ba78-3ea9-40b8-a983-4474c1868dc2",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "TSLA"
+          }
+        }
+      ],
+      "evaluation_entries": [
+        "bd85840f-579a-4597-8b83-9bd18e2904ba",
+        "ab342210-5746-4933-b5bb-28042701de51",
+        "e5fa0600-11ce-40a4-87ea-cc2b86387216",
+        "2ef3ba78-3ea9-40b8-a983-4474c1868dc2"
+      ],
+      "execution_results": [
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "NVDA"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "MSFT"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "AAPL"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "TSLA"
+        }
+      ],
+      "analytics_summary": {
+        "win_rate": 0.0,
+        "profit_factor": 0.0,
+        "average_r": 0.0,
+        "expectancy": 0.0,
+        "drawdown": 0.0,
+        "sharpe": 0.0,
+        "avg_trade_duration": 0.0,
+        "capital_efficiency": 0.0
+      },
+      "critic_reviews": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "replay_results": {
+        "validation": {
+          "label": "active_strategy_sample",
+          "passed": true,
+          "details": {
+            "trade_count": 31
+          }
+        },
+        "critic_decision": {
+          "stage": "replay_review",
+          "decision": "approve",
+          "rationale": "Replay conclusions appear robust under available validation checks.",
+          "recommendation": "Accept replay findings for further validation.",
+          "risk_level": "low",
+          "category": "replay",
+          "metadata": {
+            "label": "active_strategy_sample",
+            "issues": [],
+            "trade_count": 31
+          },
+          "created_at": "2026-05-29T13:36:11.368340"
+        }
+      },
+      "experiment_results": [],
+      "report_count": 7,
+      "lifecycle": {
+        "stage_count": 19,
+        "success_rate": 1.0,
+        "failures": 0,
+        "rejected_actions": 8,
+        "missing_data": 0,
+        "average_latency_seconds": 0.025091233326950006,
+        "current_stage": {
+          "stage_name": "HERMES_REVIEW",
+          "status": "entered",
+          "event": "entered",
+          "details": "Storing orchestration report",
+          "latency_seconds": null,
+          "failures": 0,
+          "rejected_actions": 0,
+          "missing_data": 0,
+          "timestamp": "2026-05-29T13:36:11.383656"
+        },
+        "history": [
+          {
+            "stage_name": "SCAN",
+            "status": "entered",
+            "event": "entered",
+            "details": "Starting symbol scan",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.157674"
+          },
+          {
+            "stage_name": "SCAN",
+            "status": "pass",
+            "event": "completed",
+            "details": "Symbol scan complete",
+            "latency_seconds": 0.1392844000365585,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.296975"
+          },
+          {
+            "stage_name": "SCORE",
+            "status": "entered",
+            "event": "entered",
+            "details": "Scoring candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.296982"
+          },
+          {
+            "stage_name": "SCORE",
+            "status": "pass",
+            "event": "completed",
+            "details": "Candidate scoring complete",
+            "latency_seconds": 1.819990575313568e-05,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.297006"
+          },
+          {
+            "stage_name": "CRITIC",
+            "status": "entered",
+            "event": "entered",
+            "details": "Reviewing scored candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.297011"
+          },
+          {
+            "stage_name": "CRITIC",
+            "status": "pass",
+            "event": "completed",
+            "details": "Critic review complete",
+            "latency_seconds": 3.6999117583036423e-06,
+            "failures": 0,
+            "rejected_actions": 4,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.297023"
+          },
+          {
+            "stage_name": "RISK",
+            "status": "entered",
+            "event": "entered",
+            "details": "Risk analysis for reviewed candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.297028"
+          },
+          {
+            "stage_name": "RISK",
+            "status": "pass",
+            "event": "completed",
+            "details": "Risk analysis complete",
+            "latency_seconds": 3.899913281202316e-06,
+            "failures": 0,
+            "rejected_actions": 4,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.297038"
+          },
+          {
+            "stage_name": "EXECUTION",
+            "status": "entered",
+            "event": "entered",
+            "details": "Recording evaluation entries",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.297043"
+          },
+          {
+            "stage_name": "EXECUTION",
+            "status": "pass",
+            "event": "completed",
+            "details": "Evaluation journaling complete",
+            "latency_seconds": 0.07061609998345375,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.367673"
+          },
+          {
+            "stage_name": "SIMULATOR",
+            "status": "entered",
+            "event": "entered",
+            "details": "Simulating approved candidate execution",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.367681"
+          },
+          {
+            "stage_name": "SIMULATOR",
+            "status": "pass",
+            "event": "completed",
+            "details": "Simulator stage complete",
+            "latency_seconds": 3.600027412176132e-06,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.367692"
+          },
+          {
+            "stage_name": "JOURNAL",
+            "status": "entered",
+            "event": "entered",
+            "details": "Verifying journal persistence",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.367695"
+          },
+          {
+            "stage_name": "JOURNAL",
+            "status": "pass",
+            "event": "completed",
+            "details": "Journal persistence verified",
+            "latency_seconds": 0.00023110001347959042,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.367933"
+          },
+          {
+            "stage_name": "REPLAY",
+            "status": "entered",
+            "event": "entered",
+            "details": "Evaluating replay feedback",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.367938"
+          },
+          {
+            "stage_name": "REPLAY",
+            "status": "pass",
+            "event": "completed",
+            "details": "Replay feedback integrated",
+            "latency_seconds": 0.012090900214388967,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.380046"
+          },
+          {
+            "stage_name": "ANALYTICS",
+            "status": "entered",
+            "event": "entered",
+            "details": "Collecting analytics and reports",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.380054"
+          },
+          {
+            "stage_name": "ANALYTICS",
+            "status": "pass",
+            "event": "completed",
+            "details": "Analytics report generated",
+            "latency_seconds": 0.003569199936464429,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.383644"
+          },
+          {
+            "stage_name": "HERMES_REVIEW",
+            "status": "entered",
+            "event": "entered",
+            "details": "Storing orchestration report",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:11.383656"
+          }
+        ]
+      }
+    },
+    "metadata": {
+      "run_id": "hermes-run-20260529T133611-97b47b32"
+    }
+  },
+  {
+    "report_id": "report-20260529T133646-9",
+    "created_at": "2026-05-29T13:36:46.756986",
+    "report_type": "hermes_orchestration_cycle",
+    "content": {
+      "run_id": "hermes-run-20260529T133646-33f7c421",
+      "strategy": "OpeningMomentum",
+      "strategy_version": "1.0",
+      "candidate_summary": [
+        {
+          "candidate": {
+            "symbol": "MSFT",
+            "price": 440.04,
+            "volume": 87362,
+            "timestamp": "2026-05-29T13:36:46.736326",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dummy-trade-id",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "MSFT"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "AAPL",
+            "price": 314.21,
+            "volume": 83518,
+            "timestamp": "2026-05-29T13:36:46.736366",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dummy-trade-id",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "AAPL"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "TSLA",
+            "price": 437.7,
+            "volume": 19323,
+            "timestamp": "2026-05-29T13:36:46.736379",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dummy-trade-id",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "TSLA"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "NVDA",
+            "price": 212.97,
+            "volume": 119746,
+            "timestamp": "2026-05-29T13:36:46.736405",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dummy-trade-id",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "NVDA"
+          }
+        }
+      ],
+      "evaluation_entries": [
+        "dummy-trade-id",
+        "dummy-trade-id",
+        "dummy-trade-id",
+        "dummy-trade-id"
+      ],
+      "execution_results": [
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "MSFT"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "AAPL"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "TSLA"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "NVDA"
+        }
+      ],
+      "analytics_summary": {
+        "win_rate": 0.0,
+        "profit_factor": 0.0,
+        "average_r": 0.0,
+        "expectancy": 0.0,
+        "drawdown": 0.0,
+        "sharpe": 0.0,
+        "avg_trade_duration": 0.0,
+        "capital_efficiency": 0.0
+      },
+      "critic_reviews": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "replay_results": {
+        "validation": {
+          "label": "active_strategy_sample",
+          "passed": true,
+          "details": {
+            "trade_count": 31
+          }
+        },
+        "critic_decision": {
+          "stage": "replay_review",
+          "decision": "approve",
+          "rationale": "Replay conclusions appear robust under available validation checks.",
+          "recommendation": "Accept replay findings for further validation.",
+          "risk_level": "low",
+          "category": "replay",
+          "metadata": {
+            "label": "active_strategy_sample",
+            "issues": [],
+            "trade_count": 31
+          },
+          "created_at": "2026-05-29T13:36:46.737384"
+        }
+      },
+      "experiment_results": [],
+      "report_count": 8,
+      "lifecycle": {
+        "stage_count": 19,
+        "success_rate": 1.0,
+        "failures": 0,
+        "rejected_actions": 8,
+        "missing_data": 1,
+        "average_latency_seconds": 0.07071021113855143,
+        "current_stage": {
+          "stage_name": "HERMES_REVIEW",
+          "status": "entered",
+          "event": "entered",
+          "details": "Storing orchestration report",
+          "latency_seconds": null,
+          "failures": 0,
+          "rejected_actions": 0,
+          "missing_data": 0,
+          "timestamp": "2026-05-29T13:36:46.756941"
+        },
+        "history": [
+          {
+            "stage_name": "SCAN",
+            "status": "entered",
+            "event": "entered",
+            "details": "Starting symbol scan",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.120344"
+          },
+          {
+            "stage_name": "SCAN",
+            "status": "pass",
+            "event": "completed",
+            "details": "Symbol scan complete",
+            "latency_seconds": 0.6160718000028282,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.736434"
+          },
+          {
+            "stage_name": "SCORE",
+            "status": "entered",
+            "event": "entered",
+            "details": "Scoring candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.736441"
+          },
+          {
+            "stage_name": "SCORE",
+            "status": "pass",
+            "event": "completed",
+            "details": "Candidate scoring complete",
+            "latency_seconds": 2.3200176656246185e-05,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.736470"
+          },
+          {
+            "stage_name": "CRITIC",
+            "status": "entered",
+            "event": "entered",
+            "details": "Reviewing scored candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.736474"
+          },
+          {
+            "stage_name": "CRITIC",
+            "status": "pass",
+            "event": "completed",
+            "details": "Critic review complete",
+            "latency_seconds": 4.500150680541992e-06,
+            "failures": 0,
+            "rejected_actions": 4,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.736488"
+          },
+          {
+            "stage_name": "RISK",
+            "status": "entered",
+            "event": "entered",
+            "details": "Risk analysis for reviewed candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.736493"
+          },
+          {
+            "stage_name": "RISK",
+            "status": "pass",
+            "event": "completed",
+            "details": "Risk analysis complete",
+            "latency_seconds": 4.899920895695686e-06,
+            "failures": 0,
+            "rejected_actions": 4,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.736504"
+          },
+          {
+            "stage_name": "EXECUTION",
+            "status": "entered",
+            "event": "entered",
+            "details": "Recording evaluation entries",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.736508"
+          },
+          {
+            "stage_name": "EXECUTION",
+            "status": "pass",
+            "event": "completed",
+            "details": "Evaluation journaling complete",
+            "latency_seconds": 6.600050255656242e-06,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.736519"
+          },
+          {
+            "stage_name": "SIMULATOR",
+            "status": "entered",
+            "event": "entered",
+            "details": "Simulating approved candidate execution",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.736523"
+          },
+          {
+            "stage_name": "SIMULATOR",
+            "status": "pass",
+            "event": "completed",
+            "details": "Simulator stage complete",
+            "latency_seconds": 4.699919372797012e-06,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.736535"
+          },
+          {
+            "stage_name": "JOURNAL",
+            "status": "entered",
+            "event": "entered",
+            "details": "Verifying journal persistence",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.736539"
+          },
+          {
+            "stage_name": "JOURNAL",
+            "status": "pass",
+            "event": "completed",
+            "details": "Journal persistence verified",
+            "latency_seconds": 0.0003285000566393137,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 1,
+            "timestamp": "2026-05-29T13:36:46.736879"
+          },
+          {
+            "stage_name": "REPLAY",
+            "status": "entered",
+            "event": "entered",
+            "details": "Evaluating replay feedback",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.736884"
+          },
+          {
+            "stage_name": "REPLAY",
+            "status": "pass",
+            "event": "completed",
+            "details": "Replay feedback integrated",
+            "latency_seconds": 0.015778099885210395,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.752690"
+          },
+          {
+            "stage_name": "ANALYTICS",
+            "status": "entered",
+            "event": "entered",
+            "details": "Collecting analytics and reports",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.752704"
+          },
+          {
+            "stage_name": "ANALYTICS",
+            "status": "pass",
+            "event": "completed",
+            "details": "Analytics report generated",
+            "latency_seconds": 0.004169600084424019,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.756889"
+          },
+          {
+            "stage_name": "HERMES_REVIEW",
+            "status": "entered",
+            "event": "entered",
+            "details": "Storing orchestration report",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.756941"
+          }
+        ]
+      }
+    },
+    "metadata": {
+      "run_id": "hermes-run-20260529T133646-33f7c421"
+    }
+  },
+  {
+    "report_id": "report-20260529T133647-10",
+    "created_at": "2026-05-29T13:36:47.042749",
+    "report_type": "hermes_orchestration_cycle",
+    "content": {
+      "run_id": "hermes-run-20260529T133646-ed41195b",
+      "strategy": "OpeningMomentum",
+      "strategy_version": "1.0",
+      "candidate_summary": [
+        {
+          "candidate": {
+            "symbol": "MSFT",
+            "price": 440.04,
+            "volume": 87362,
+            "timestamp": "2026-05-29T13:36:46.944586",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "4ca6ca8f-82fd-44e5-9e1a-6eb71d3cd987",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "MSFT"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "AAPL",
+            "price": 314.21,
+            "volume": 83518,
+            "timestamp": "2026-05-29T13:36:46.944622",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dffa8701-f984-4c42-b9a9-b9aeec7dbb01",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "AAPL"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "TSLA",
+            "price": 437.7,
+            "volume": 19323,
+            "timestamp": "2026-05-29T13:36:46.944628",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "f01fd32c-69c5-4a65-b203-0dfe26a35537",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "TSLA"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "NVDA",
+            "price": 212.92,
+            "volume": 119746,
+            "timestamp": "2026-05-29T13:36:46.944634",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "1c4c4e02-2a88-4c21-a8be-a6e819bff6af",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "NVDA"
+          }
+        }
+      ],
+      "evaluation_entries": [
+        "4ca6ca8f-82fd-44e5-9e1a-6eb71d3cd987",
+        "dffa8701-f984-4c42-b9a9-b9aeec7dbb01",
+        "f01fd32c-69c5-4a65-b203-0dfe26a35537",
+        "1c4c4e02-2a88-4c21-a8be-a6e819bff6af"
+      ],
+      "execution_results": [
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "MSFT"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "AAPL"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "TSLA"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "NVDA"
+        }
+      ],
+      "analytics_summary": {
+        "win_rate": 0.0,
+        "profit_factor": 0.0,
+        "average_r": 0.0,
+        "expectancy": 0.0,
+        "drawdown": 0.0,
+        "sharpe": 0.0,
+        "avg_trade_duration": 0.0,
+        "capital_efficiency": 0.0
+      },
+      "critic_reviews": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "replay_results": {
+        "validation": {
+          "label": "active_strategy_sample",
+          "passed": true,
+          "details": {
+            "trade_count": 35
+          }
+        },
+        "critic_decision": {
+          "stage": "replay_review",
+          "decision": "approve",
+          "rationale": "Replay conclusions appear robust under available validation checks.",
+          "recommendation": "Accept replay findings for further validation.",
+          "risk_level": "low",
+          "category": "replay",
+          "metadata": {
+            "label": "active_strategy_sample",
+            "issues": [],
+            "trade_count": 35
+          },
+          "created_at": "2026-05-29T13:36:47.023694"
+        }
+      },
+      "experiment_results": [],
+      "report_count": 9,
+      "lifecycle": {
+        "stage_count": 19,
+        "success_rate": 1.0,
+        "failures": 0,
+        "rejected_actions": 8,
+        "missing_data": 0,
+        "average_latency_seconds": 0.029043777819929853,
+        "current_stage": {
+          "stage_name": "HERMES_REVIEW",
+          "status": "entered",
+          "event": "entered",
+          "details": "Storing orchestration report",
+          "latency_seconds": null,
+          "failures": 0,
+          "rejected_actions": 0,
+          "missing_data": 0,
+          "timestamp": "2026-05-29T13:36:47.042684"
+        },
+        "history": [
+          {
+            "stage_name": "SCAN",
+            "status": "entered",
+            "event": "entered",
+            "details": "Starting symbol scan",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.781125"
+          },
+          {
+            "stage_name": "SCAN",
+            "status": "pass",
+            "event": "completed",
+            "details": "Symbol scan complete",
+            "latency_seconds": 0.1635159000288695,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.944652"
+          },
+          {
+            "stage_name": "SCORE",
+            "status": "entered",
+            "event": "entered",
+            "details": "Scoring candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.944657"
+          },
+          {
+            "stage_name": "SCORE",
+            "status": "pass",
+            "event": "completed",
+            "details": "Candidate scoring complete",
+            "latency_seconds": 1.3700220733880997e-05,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.944674"
+          },
+          {
+            "stage_name": "CRITIC",
+            "status": "entered",
+            "event": "entered",
+            "details": "Reviewing scored candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.944677"
+          },
+          {
+            "stage_name": "CRITIC",
+            "status": "pass",
+            "event": "completed",
+            "details": "Critic review complete",
+            "latency_seconds": 2.8999056667089462e-06,
+            "failures": 0,
+            "rejected_actions": 4,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.944685"
+          },
+          {
+            "stage_name": "RISK",
+            "status": "entered",
+            "event": "entered",
+            "details": "Risk analysis for reviewed candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.944688"
+          },
+          {
+            "stage_name": "RISK",
+            "status": "pass",
+            "event": "completed",
+            "details": "Risk analysis complete",
+            "latency_seconds": 2.800021320581436e-06,
+            "failures": 0,
+            "rejected_actions": 4,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.944695"
+          },
+          {
+            "stage_name": "EXECUTION",
+            "status": "entered",
+            "event": "entered",
+            "details": "Recording evaluation entries",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:46.944697"
+          },
+          {
+            "stage_name": "EXECUTION",
+            "status": "pass",
+            "event": "completed",
+            "details": "Evaluation journaling complete",
+            "latency_seconds": 0.07829730003140867,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:47.023018"
+          },
+          {
+            "stage_name": "SIMULATOR",
+            "status": "entered",
+            "event": "entered",
+            "details": "Simulating approved candidate execution",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:47.023029"
+          },
+          {
+            "stage_name": "SIMULATOR",
+            "status": "pass",
+            "event": "completed",
+            "details": "Simulator stage complete",
+            "latency_seconds": 4.400033503770828e-06,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:47.023040"
+          },
+          {
+            "stage_name": "JOURNAL",
+            "status": "entered",
+            "event": "entered",
+            "details": "Verifying journal persistence",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:47.023043"
+          },
+          {
+            "stage_name": "JOURNAL",
+            "status": "pass",
+            "event": "completed",
+            "details": "Journal persistence verified",
+            "latency_seconds": 0.00026350002735853195,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:47.023314"
+          },
+          {
+            "stage_name": "REPLAY",
+            "status": "entered",
+            "event": "entered",
+            "details": "Evaluating replay feedback",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:47.023318"
+          },
+          {
+            "stage_name": "REPLAY",
+            "status": "pass",
+            "event": "completed",
+            "details": "Replay feedback integrated",
+            "latency_seconds": 0.01468150014989078,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:47.038025"
+          },
+          {
+            "stage_name": "ANALYTICS",
+            "status": "entered",
+            "event": "entered",
+            "details": "Collecting analytics and reports",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:47.038035"
+          },
+          {
+            "stage_name": "ANALYTICS",
+            "status": "pass",
+            "event": "completed",
+            "details": "Analytics report generated",
+            "latency_seconds": 0.004611999960616231,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:47.042671"
+          },
+          {
+            "stage_name": "HERMES_REVIEW",
+            "status": "entered",
+            "event": "entered",
+            "details": "Storing orchestration report",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:36:47.042684"
+          }
+        ]
+      }
+    },
+    "metadata": {
+      "run_id": "hermes-run-20260529T133646-ed41195b"
+    }
+  },
+  {
+    "report_id": "report-20260529T133706-11",
+    "created_at": "2026-05-29T13:37:06.898789",
+    "report_type": "hermes_orchestration_cycle",
+    "content": {
+      "run_id": "hermes-run-20260529T133706-1530d7c2",
+      "strategy": "OpeningMomentum",
+      "strategy_version": "1.0",
+      "candidate_summary": [
+        {
+          "candidate": {
+            "symbol": "TSLA",
+            "price": 437.635,
+            "volume": 23353,
+            "timestamp": "2026-05-29T13:37:06.864571",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dummy-trade-id",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "TSLA"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "NVDA",
+            "price": 213.195,
+            "volume": 138922,
+            "timestamp": "2026-05-29T13:37:06.864645",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dummy-trade-id",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "NVDA"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "MSFT",
+            "price": 439.995,
+            "volume": 101956,
+            "timestamp": "2026-05-29T13:37:06.864656",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dummy-trade-id",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "MSFT"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "AAPL",
+            "price": 314.145,
+            "volume": 99728,
+            "timestamp": "2026-05-29T13:37:06.864667",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dummy-trade-id",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "AAPL"
+          }
+        }
+      ],
+      "evaluation_entries": [
+        "dummy-trade-id",
+        "dummy-trade-id",
+        "dummy-trade-id",
+        "dummy-trade-id"
+      ],
+      "execution_results": [
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "TSLA"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "NVDA"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "MSFT"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "AAPL"
+        }
+      ],
+      "analytics_summary": {
+        "win_rate": 0.0,
+        "profit_factor": 0.0,
+        "average_r": 0.0,
+        "expectancy": 0.0,
+        "drawdown": 0.0,
+        "sharpe": 0.0,
+        "avg_trade_duration": 0.0,
+        "capital_efficiency": 0.0
+      },
+      "critic_reviews": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "replay_results": {
+        "validation": {
+          "label": "active_strategy_sample",
+          "passed": true,
+          "details": {
+            "trade_count": 35
+          }
+        },
+        "critic_decision": {
+          "stage": "replay_review",
+          "decision": "approve",
+          "rationale": "Replay conclusions appear robust under available validation checks.",
+          "recommendation": "Accept replay findings for further validation.",
+          "risk_level": "low",
+          "category": "replay",
+          "metadata": {
+            "label": "active_strategy_sample",
+            "issues": [],
+            "trade_count": 35
+          },
+          "created_at": "2026-05-29T13:37:06.866432"
+        }
+      },
+      "experiment_results": [],
+      "report_count": 10,
+      "lifecycle": {
+        "stage_count": 19,
+        "success_rate": 1.0,
+        "failures": 0,
+        "rejected_actions": 8,
+        "missing_data": 1,
+        "average_latency_seconds": 0.08206036668788227,
+        "current_stage": {
+          "stage_name": "HERMES_REVIEW",
+          "status": "entered",
+          "event": "entered",
+          "details": "Storing orchestration report",
+          "latency_seconds": null,
+          "failures": 0,
+          "rejected_actions": 0,
+          "missing_data": 0,
+          "timestamp": "2026-05-29T13:37:06.898649"
+        },
+        "history": [
+          {
+            "stage_name": "SCAN",
+            "status": "entered",
+            "event": "entered",
+            "details": "Starting symbol scan",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.159827"
+          },
+          {
+            "stage_name": "SCAN",
+            "status": "pass",
+            "event": "completed",
+            "details": "Symbol scan complete",
+            "latency_seconds": 0.7048398000188172,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.864688"
+          },
+          {
+            "stage_name": "SCORE",
+            "status": "entered",
+            "event": "entered",
+            "details": "Scoring candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.864694"
+          },
+          {
+            "stage_name": "SCORE",
+            "status": "pass",
+            "event": "completed",
+            "details": "Candidate scoring complete",
+            "latency_seconds": 1.910002902150154e-05,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.864717"
+          },
+          {
+            "stage_name": "CRITIC",
+            "status": "entered",
+            "event": "entered",
+            "details": "Reviewing scored candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.864721"
+          },
+          {
+            "stage_name": "CRITIC",
+            "status": "pass",
+            "event": "completed",
+            "details": "Critic review complete",
+            "latency_seconds": 3.700144588947296e-06,
+            "failures": 0,
+            "rejected_actions": 4,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.864732"
+          },
+          {
+            "stage_name": "RISK",
+            "status": "entered",
+            "event": "entered",
+            "details": "Risk analysis for reviewed candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.864804"
+          },
+          {
+            "stage_name": "RISK",
+            "status": "pass",
+            "event": "completed",
+            "details": "Risk analysis complete",
+            "latency_seconds": 5.299923941493034e-06,
+            "failures": 0,
+            "rejected_actions": 4,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.864817"
+          },
+          {
+            "stage_name": "EXECUTION",
+            "status": "entered",
+            "event": "entered",
+            "details": "Recording evaluation entries",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.864820"
+          },
+          {
+            "stage_name": "EXECUTION",
+            "status": "pass",
+            "event": "completed",
+            "details": "Evaluation journaling complete",
+            "latency_seconds": 5.400041118264198e-06,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.864830"
+          },
+          {
+            "stage_name": "SIMULATOR",
+            "status": "entered",
+            "event": "entered",
+            "details": "Simulating approved candidate execution",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.864833"
+          },
+          {
+            "stage_name": "SIMULATOR",
+            "status": "pass",
+            "event": "completed",
+            "details": "Simulator stage complete",
+            "latency_seconds": 4.09991480410099e-06,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.864843"
+          },
+          {
+            "stage_name": "JOURNAL",
+            "status": "entered",
+            "event": "entered",
+            "details": "Verifying journal persistence",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.864845"
+          },
+          {
+            "stage_name": "JOURNAL",
+            "status": "pass",
+            "event": "completed",
+            "details": "Journal persistence verified",
+            "latency_seconds": 0.0009355000220239162,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 1,
+            "timestamp": "2026-05-29T13:37:06.865799"
+          },
+          {
+            "stage_name": "REPLAY",
+            "status": "entered",
+            "event": "entered",
+            "details": "Evaluating replay feedback",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.865810"
+          },
+          {
+            "stage_name": "REPLAY",
+            "status": "pass",
+            "event": "completed",
+            "details": "Replay feedback integrated",
+            "latency_seconds": 0.026555800111964345,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.892390"
+          },
+          {
+            "stage_name": "ANALYTICS",
+            "status": "entered",
+            "event": "entered",
+            "details": "Collecting analytics and reports",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.892401"
+          },
+          {
+            "stage_name": "ANALYTICS",
+            "status": "pass",
+            "event": "completed",
+            "details": "Analytics report generated",
+            "latency_seconds": 0.006174599984660745,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.898619"
+          },
+          {
+            "stage_name": "HERMES_REVIEW",
+            "status": "entered",
+            "event": "entered",
+            "details": "Storing orchestration report",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.898649"
+          }
+        ]
+      }
+    },
+    "metadata": {
+      "run_id": "hermes-run-20260529T133706-1530d7c2"
+    }
+  },
+  {
+    "report_id": "report-20260529T133707-12",
+    "created_at": "2026-05-29T13:37:07.564951",
+    "report_type": "hermes_orchestration_cycle",
+    "content": {
+      "run_id": "hermes-run-20260529T133706-763a33c9",
+      "strategy": "OpeningMomentum",
+      "strategy_version": "1.0",
+      "candidate_summary": [
+        {
+          "candidate": {
+            "symbol": "NVDA",
+            "price": 213.22,
+            "volume": 138922,
+            "timestamp": "2026-05-29T13:37:07.140193",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "fcc9aecb-dadb-4d75-8b4d-8dfb77819085",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "NVDA"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "MSFT",
+            "price": 439.995,
+            "volume": 101956,
+            "timestamp": "2026-05-29T13:37:07.140268",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "401c4c0d-28f3-4591-b2b9-7e29f16d3a1e",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "MSFT"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "AAPL",
+            "price": 314.145,
+            "volume": 99728,
+            "timestamp": "2026-05-29T13:37:07.140303",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "26547f92-cd7b-4c70-9045-e96bf19f8d2c",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "AAPL"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "TSLA",
+            "price": 437.635,
+            "volume": 23353,
+            "timestamp": "2026-05-29T13:37:07.140428",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "98f7043d-1250-447a-b402-1c7821845260",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "TSLA"
+          }
+        }
+      ],
+      "evaluation_entries": [
+        "fcc9aecb-dadb-4d75-8b4d-8dfb77819085",
+        "401c4c0d-28f3-4591-b2b9-7e29f16d3a1e",
+        "26547f92-cd7b-4c70-9045-e96bf19f8d2c",
+        "98f7043d-1250-447a-b402-1c7821845260"
+      ],
+      "execution_results": [
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "NVDA"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "MSFT"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "AAPL"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "TSLA"
+        }
+      ],
+      "analytics_summary": {
+        "win_rate": 0.0,
+        "profit_factor": 0.0,
+        "average_r": 0.0,
+        "expectancy": 0.0,
+        "drawdown": 0.0,
+        "sharpe": 0.0,
+        "avg_trade_duration": 0.0,
+        "capital_efficiency": 0.0
+      },
+      "critic_reviews": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "replay_results": {
+        "validation": {
+          "label": "active_strategy_sample",
+          "passed": true,
+          "details": {
+            "trade_count": 39
+          }
+        },
+        "critic_decision": {
+          "stage": "replay_review",
+          "decision": "approve",
+          "rationale": "Replay conclusions appear robust under available validation checks.",
+          "recommendation": "Accept replay findings for further validation.",
+          "risk_level": "low",
+          "category": "replay",
+          "metadata": {
+            "label": "active_strategy_sample",
+            "issues": [],
+            "trade_count": 39
+          },
+          "created_at": "2026-05-29T13:37:07.438329"
+        }
+      },
+      "experiment_results": [],
+      "report_count": 11,
+      "lifecycle": {
+        "stage_count": 19,
+        "success_rate": 1.0,
+        "failures": 0,
+        "rejected_actions": 8,
+        "missing_data": 0,
+        "average_latency_seconds": 0.06513427772248785,
+        "current_stage": {
+          "stage_name": "HERMES_REVIEW",
+          "status": "entered",
+          "event": "entered",
+          "details": "Storing orchestration report",
+          "latency_seconds": null,
+          "failures": 0,
+          "rejected_actions": 0,
+          "missing_data": 0,
+          "timestamp": "2026-05-29T13:37:07.564811"
+        },
+        "history": [
+          {
+            "stage_name": "SCAN",
+            "status": "entered",
+            "event": "entered",
+            "details": "Starting symbol scan",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:06.977520"
+          },
+          {
+            "stage_name": "SCAN",
+            "status": "pass",
+            "event": "completed",
+            "details": "Symbol scan complete",
+            "latency_seconds": 0.16294539999216795,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.140500"
+          },
+          {
+            "stage_name": "SCORE",
+            "status": "entered",
+            "event": "entered",
+            "details": "Scoring candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.140513"
+          },
+          {
+            "stage_name": "SCORE",
+            "status": "pass",
+            "event": "completed",
+            "details": "Candidate scoring complete",
+            "latency_seconds": 6.789993494749069e-05,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.140627"
+          },
+          {
+            "stage_name": "CRITIC",
+            "status": "entered",
+            "event": "entered",
+            "details": "Reviewing scored candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.140646"
+          },
+          {
+            "stage_name": "CRITIC",
+            "status": "pass",
+            "event": "completed",
+            "details": "Critic review complete",
+            "latency_seconds": 5.7998113334178925e-06,
+            "failures": 0,
+            "rejected_actions": 4,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.140671"
+          },
+          {
+            "stage_name": "RISK",
+            "status": "entered",
+            "event": "entered",
+            "details": "Risk analysis for reviewed candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.140681"
+          },
+          {
+            "stage_name": "RISK",
+            "status": "pass",
+            "event": "completed",
+            "details": "Risk analysis complete",
+            "latency_seconds": 5.9998128563165665e-06,
+            "failures": 0,
+            "rejected_actions": 4,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.140701"
+          },
+          {
+            "stage_name": "EXECUTION",
+            "status": "entered",
+            "event": "entered",
+            "details": "Recording evaluation entries",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.140710"
+          },
+          {
+            "stage_name": "EXECUTION",
+            "status": "pass",
+            "event": "completed",
+            "details": "Evaluation journaling complete",
+            "latency_seconds": 0.289943799842149,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.430704"
+          },
+          {
+            "stage_name": "SIMULATOR",
+            "status": "entered",
+            "event": "entered",
+            "details": "Simulating approved candidate execution",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.430941"
+          },
+          {
+            "stage_name": "SIMULATOR",
+            "status": "pass",
+            "event": "completed",
+            "details": "Simulator stage complete",
+            "latency_seconds": 1.5600118786096573e-05,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.431028"
+          },
+          {
+            "stage_name": "JOURNAL",
+            "status": "entered",
+            "event": "entered",
+            "details": "Verifying journal persistence",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.431305"
+          },
+          {
+            "stage_name": "JOURNAL",
+            "status": "pass",
+            "event": "completed",
+            "details": "Journal persistence verified",
+            "latency_seconds": 0.0024025000166147947,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.433761"
+          },
+          {
+            "stage_name": "REPLAY",
+            "status": "entered",
+            "event": "entered",
+            "details": "Evaluating replay feedback",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.433788"
+          },
+          {
+            "stage_name": "REPLAY",
+            "status": "pass",
+            "event": "completed",
+            "details": "Replay feedback integrated",
+            "latency_seconds": 0.10492479987442493,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.538758"
+          },
+          {
+            "stage_name": "ANALYTICS",
+            "status": "entered",
+            "event": "entered",
+            "details": "Collecting analytics and reports",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.538783"
+          },
+          {
+            "stage_name": "ANALYTICS",
+            "status": "pass",
+            "event": "completed",
+            "details": "Analytics report generated",
+            "latency_seconds": 0.025896700099110603,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.564773"
+          },
+          {
+            "stage_name": "HERMES_REVIEW",
+            "status": "entered",
+            "event": "entered",
+            "details": "Storing orchestration report",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:37:07.564811"
+          }
+        ]
+      }
+    },
+    "metadata": {
+      "run_id": "hermes-run-20260529T133706-763a33c9"
+    }
+  },
+  {
+    "report_id": "report-20260529T134708-13",
+    "created_at": "2026-05-29T13:47:08.182775",
+    "report_type": "hermes_orchestration_cycle",
+    "content": {
+      "run_id": "hermes-run-20260529T134706-78a0a22e",
+      "strategy": "OpeningMomentum",
+      "strategy_version": "1.0",
+      "candidate_summary": [
+        {
+          "candidate": {
+            "symbol": "NVDA",
+            "price": 215.76,
+            "volume": 321152,
+            "timestamp": "2026-05-29T13:47:08.050497",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dummy-trade-id",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "NVDA"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "MSFT",
+            "price": 438.63,
+            "volume": 162769,
+            "timestamp": "2026-05-29T13:47:08.050627",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dummy-trade-id",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "MSFT"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "AAPL",
+            "price": 313.66,
+            "volume": 174117,
+            "timestamp": "2026-05-29T13:47:08.050692",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dummy-trade-id",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "AAPL"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "TSLA",
+            "price": 438.75,
+            "volume": 38354,
+            "timestamp": "2026-05-29T13:47:08.050743",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "dummy-trade-id",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "TSLA"
+          }
+        }
+      ],
+      "evaluation_entries": [
+        "dummy-trade-id",
+        "dummy-trade-id",
+        "dummy-trade-id",
+        "dummy-trade-id"
+      ],
+      "execution_results": [
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "NVDA"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "MSFT"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "AAPL"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "TSLA"
+        }
+      ],
+      "analytics_summary": {
+        "win_rate": 0.0,
+        "profit_factor": 0.0,
+        "average_r": 0.0,
+        "expectancy": 0.0,
+        "drawdown": 0.0,
+        "sharpe": 0.0,
+        "avg_trade_duration": 0.0,
+        "capital_efficiency": 0.0
+      },
+      "critic_reviews": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "replay_results": {
+        "validation": {
+          "label": "active_strategy_sample",
+          "passed": true,
+          "details": {
+            "trade_count": 39
+          }
+        },
+        "critic_decision": {
+          "stage": "replay_review",
+          "decision": "approve",
+          "rationale": "Replay conclusions appear robust under available validation checks.",
+          "recommendation": "Accept replay findings for further validation.",
+          "risk_level": "low",
+          "category": "replay",
+          "metadata": {
+            "label": "active_strategy_sample",
+            "issues": [],
+            "trade_count": 39
+          },
+          "created_at": "2026-05-29T13:47:08.056448"
+        }
+      },
+      "experiment_results": [],
+      "report_count": 12,
+      "lifecycle": {
+        "stage_count": 19,
+        "success_rate": 1.0,
+        "failures": 0,
+        "rejected_actions": 8,
+        "missing_data": 1,
+        "average_latency_seconds": 0.14474355561348298,
+        "current_stage": {
+          "stage_name": "HERMES_REVIEW",
+          "status": "entered",
+          "event": "entered",
+          "details": "Storing orchestration report",
+          "latency_seconds": null,
+          "failures": 0,
+          "rejected_actions": 0,
+          "missing_data": 0,
+          "timestamp": "2026-05-29T13:47:08.182025"
+        },
+        "history": [
+          {
+            "stage_name": "SCAN",
+            "status": "entered",
+            "event": "entered",
+            "details": "Starting symbol scan",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:06.878744"
+          },
+          {
+            "stage_name": "SCAN",
+            "status": "pass",
+            "event": "completed",
+            "details": "Symbol scan complete",
+            "latency_seconds": 1.1720692000817508,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.050854"
+          },
+          {
+            "stage_name": "SCORE",
+            "status": "entered",
+            "event": "entered",
+            "details": "Scoring candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.050883"
+          },
+          {
+            "stage_name": "SCORE",
+            "status": "pass",
+            "event": "completed",
+            "details": "Candidate scoring complete",
+            "latency_seconds": 7.400009781122208e-05,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.050986"
+          },
+          {
+            "stage_name": "CRITIC",
+            "status": "entered",
+            "event": "entered",
+            "details": "Reviewing scored candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.051012"
+          },
+          {
+            "stage_name": "CRITIC",
+            "status": "pass",
+            "event": "completed",
+            "details": "Critic review complete",
+            "latency_seconds": 1.8200138583779335e-05,
+            "failures": 0,
+            "rejected_actions": 4,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.051070"
+          },
+          {
+            "stage_name": "RISK",
+            "status": "entered",
+            "event": "entered",
+            "details": "Risk analysis for reviewed candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.051092"
+          },
+          {
+            "stage_name": "RISK",
+            "status": "pass",
+            "event": "completed",
+            "details": "Risk analysis complete",
+            "latency_seconds": 1.850002445280552e-05,
+            "failures": 0,
+            "rejected_actions": 4,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.051143"
+          },
+          {
+            "stage_name": "EXECUTION",
+            "status": "entered",
+            "event": "entered",
+            "details": "Recording evaluation entries",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.051163"
+          },
+          {
+            "stage_name": "EXECUTION",
+            "status": "pass",
+            "event": "completed",
+            "details": "Evaluation journaling complete",
+            "latency_seconds": 2.1900050342082977e-05,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.051210"
+          },
+          {
+            "stage_name": "SIMULATOR",
+            "status": "entered",
+            "event": "entered",
+            "details": "Simulating approved candidate execution",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.051229"
+          },
+          {
+            "stage_name": "SIMULATOR",
+            "status": "pass",
+            "event": "completed",
+            "details": "Simulator stage complete",
+            "latency_seconds": 1.8300022929906845e-05,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.051280"
+          },
+          {
+            "stage_name": "JOURNAL",
+            "status": "entered",
+            "event": "entered",
+            "details": "Verifying journal persistence",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.051302"
+          },
+          {
+            "stage_name": "JOURNAL",
+            "status": "pass",
+            "event": "completed",
+            "details": "Journal persistence verified",
+            "latency_seconds": 0.0018382000271230936,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 1,
+            "timestamp": "2026-05-29T13:47:08.053205"
+          },
+          {
+            "stage_name": "REPLAY",
+            "status": "entered",
+            "event": "entered",
+            "details": "Evaluating replay feedback",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.053247"
+          },
+          {
+            "stage_name": "REPLAY",
+            "status": "pass",
+            "event": "completed",
+            "details": "Replay feedback integrated",
+            "latency_seconds": 0.10735510010272264,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.160650"
+          },
+          {
+            "stage_name": "ANALYTICS",
+            "status": "entered",
+            "event": "entered",
+            "details": "Collecting analytics and reports",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.160675"
+          },
+          {
+            "stage_name": "ANALYTICS",
+            "status": "pass",
+            "event": "completed",
+            "details": "Analytics report generated",
+            "latency_seconds": 0.02127859997563064,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.181998"
+          },
+          {
+            "stage_name": "HERMES_REVIEW",
+            "status": "entered",
+            "event": "entered",
+            "details": "Storing orchestration report",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.182025"
+          }
+        ]
+      }
+    },
+    "metadata": {
+      "run_id": "hermes-run-20260529T134706-78a0a22e"
+    }
+  },
+  {
+    "report_id": "report-20260529T134708-14",
+    "created_at": "2026-05-29T13:47:08.810049",
+    "report_type": "hermes_orchestration_cycle",
+    "content": {
+      "run_id": "hermes-run-20260529T134708-23954dbd",
+      "strategy": "OpeningMomentum",
+      "strategy_version": "1.0",
+      "candidate_summary": [
+        {
+          "candidate": {
+            "symbol": "MSFT",
+            "price": 438.62,
+            "volume": 162769,
+            "timestamp": "2026-05-29T13:47:08.486044",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "e9729fa8-e8ce-456a-aa90-8bd903e9b9bd",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "MSFT"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "AAPL",
+            "price": 313.66,
+            "volume": 174117,
+            "timestamp": "2026-05-29T13:47:08.486107",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "4481ed10-6483-4fba-b60a-da7d411e3a09",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "AAPL"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "TSLA",
+            "price": 438.75,
+            "volume": 38354,
+            "timestamp": "2026-05-29T13:47:08.486137",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "c4b8a86b-b3a5-405c-ba59-bee9b953207e",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "TSLA"
+          }
+        },
+        {
+          "candidate": {
+            "symbol": "NVDA",
+            "price": 215.76,
+            "volume": 321152,
+            "timestamp": "2026-05-29T13:47:08.486171",
+            "score": 0.0
+          },
+          "decision": "reject",
+          "reason": "score_below_threshold",
+          "critic_decision": null,
+          "risk_allowed": false,
+          "evaluation_id": "a9680923-c465-427e-b660-803609568242",
+          "execution_result": {
+            "status": "skipped",
+            "reason": "not approved or risk denied",
+            "symbol": "NVDA"
+          }
+        }
+      ],
+      "evaluation_entries": [
+        "e9729fa8-e8ce-456a-aa90-8bd903e9b9bd",
+        "4481ed10-6483-4fba-b60a-da7d411e3a09",
+        "c4b8a86b-b3a5-405c-ba59-bee9b953207e",
+        "a9680923-c465-427e-b660-803609568242"
+      ],
+      "execution_results": [
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "MSFT"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "AAPL"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "TSLA"
+        },
+        {
+          "status": "skipped",
+          "reason": "not approved or risk denied",
+          "symbol": "NVDA"
+        }
+      ],
+      "analytics_summary": {
+        "win_rate": 0.0,
+        "profit_factor": 0.0,
+        "average_r": 0.0,
+        "expectancy": 0.0,
+        "drawdown": 0.0,
+        "sharpe": 0.0,
+        "avg_trade_duration": 0.0,
+        "capital_efficiency": 0.0
+      },
+      "critic_reviews": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "replay_results": {
+        "validation": {
+          "label": "active_strategy_sample",
+          "passed": true,
+          "details": {
+            "trade_count": 43
+          }
+        },
+        "critic_decision": {
+          "stage": "replay_review",
+          "decision": "approve",
+          "rationale": "Replay conclusions appear robust under available validation checks.",
+          "recommendation": "Accept replay findings for further validation.",
+          "risk_level": "low",
+          "category": "replay",
+          "metadata": {
+            "label": "active_strategy_sample",
+            "issues": [],
+            "trade_count": 43
+          },
+          "created_at": "2026-05-29T13:47:08.726283"
+        }
+      },
+      "experiment_results": [],
+      "report_count": 13,
+      "lifecycle": {
+        "stage_count": 19,
+        "success_rate": 1.0,
+        "failures": 0,
+        "rejected_actions": 8,
+        "missing_data": 0,
+        "average_latency_seconds": 0.05282997774581114,
+        "current_stage": {
+          "stage_name": "HERMES_REVIEW",
+          "status": "entered",
+          "event": "entered",
+          "details": "Storing orchestration report",
+          "latency_seconds": null,
+          "failures": 0,
+          "rejected_actions": 0,
+          "missing_data": 0,
+          "timestamp": "2026-05-29T13:47:08.809932"
+        },
+        "history": [
+          {
+            "stage_name": "SCAN",
+            "status": "entered",
+            "event": "entered",
+            "details": "Starting symbol scan",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.334043"
+          },
+          {
+            "stage_name": "SCAN",
+            "status": "pass",
+            "event": "completed",
+            "details": "Symbol scan complete",
+            "latency_seconds": 0.1521682001184672,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.486242"
+          },
+          {
+            "stage_name": "SCORE",
+            "status": "entered",
+            "event": "entered",
+            "details": "Scoring candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.486261"
+          },
+          {
+            "stage_name": "SCORE",
+            "status": "pass",
+            "event": "completed",
+            "details": "Candidate scoring complete",
+            "latency_seconds": 3.8999831303954124e-05,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.486319"
+          },
+          {
+            "stage_name": "CRITIC",
+            "status": "entered",
+            "event": "entered",
+            "details": "Reviewing scored candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.486335"
+          },
+          {
+            "stage_name": "CRITIC",
+            "status": "pass",
+            "event": "completed",
+            "details": "Critic review complete",
+            "latency_seconds": 8.699949830770493e-06,
+            "failures": 0,
+            "rejected_actions": 4,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.486368"
+          },
+          {
+            "stage_name": "RISK",
+            "status": "entered",
+            "event": "entered",
+            "details": "Risk analysis for reviewed candidates",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.486383"
+          },
+          {
+            "stage_name": "RISK",
+            "status": "pass",
+            "event": "completed",
+            "details": "Risk analysis complete",
+            "latency_seconds": 8.800067007541656e-06,
+            "failures": 0,
+            "rejected_actions": 4,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.486413"
+          },
+          {
+            "stage_name": "EXECUTION",
+            "status": "entered",
+            "event": "entered",
+            "details": "Recording evaluation entries",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.486427"
+          },
+          {
+            "stage_name": "EXECUTION",
+            "status": "pass",
+            "event": "completed",
+            "details": "Evaluation journaling complete",
+            "latency_seconds": 0.23771120002493262,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.724176"
+          },
+          {
+            "stage_name": "SIMULATOR",
+            "status": "entered",
+            "event": "entered",
+            "details": "Simulating approved candidate execution",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.724196"
+          },
+          {
+            "stage_name": "SIMULATOR",
+            "status": "pass",
+            "event": "completed",
+            "details": "Simulator stage complete",
+            "latency_seconds": 7.200054824352264e-06,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.724220"
+          },
+          {
+            "stage_name": "JOURNAL",
+            "status": "entered",
+            "event": "entered",
+            "details": "Verifying journal persistence",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.724229"
+          },
+          {
+            "stage_name": "JOURNAL",
+            "status": "pass",
+            "event": "completed",
+            "details": "Journal persistence verified",
+            "latency_seconds": 0.0004906998947262764,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.724743"
+          },
+          {
+            "stage_name": "REPLAY",
+            "status": "entered",
+            "event": "entered",
+            "details": "Evaluating replay feedback",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.724764"
+          },
+          {
+            "stage_name": "REPLAY",
+            "status": "pass",
+            "event": "completed",
+            "details": "Replay feedback integrated",
+            "latency_seconds": 0.06844399985857308,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.793251"
+          },
+          {
+            "stage_name": "ANALYTICS",
+            "status": "entered",
+            "event": "entered",
+            "details": "Collecting analytics and reports",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.793272"
+          },
+          {
+            "stage_name": "ANALYTICS",
+            "status": "pass",
+            "event": "completed",
+            "details": "Analytics report generated",
+            "latency_seconds": 0.016591999912634492,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.809906"
+          },
+          {
+            "stage_name": "HERMES_REVIEW",
+            "status": "entered",
+            "event": "entered",
+            "details": "Storing orchestration report",
+            "latency_seconds": null,
+            "failures": 0,
+            "rejected_actions": 0,
+            "missing_data": 0,
+            "timestamp": "2026-05-29T13:47:08.809932"
+          }
+        ]
+      }
+    },
+    "metadata": {
+      "run_id": "hermes-run-20260529T134708-23954dbd"
+    }
+  }
+]

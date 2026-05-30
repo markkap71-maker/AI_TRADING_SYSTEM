@@ -1,0 +1,29 @@
+[
+  {
+    "name": "OpeningMomentum",
+    "version": "1.0",
+    "description": "Simple opening momentum rule-based strategy",
+    "parameters": {
+      "min_price": 5,
+      "min_volume": 500000
+    },
+    "status": "active",
+    "strategy_id": "OpeningMomentum_v1.0",
+    "change_log": [
+      {
+        "version": "1.0",
+        "date": "2026-05-29",
+        "notes": "Initial strategy registry entry and evidence-based journal support."
+      }
+    ],
+    "performance_history": [],
+    "validation_results": {}
+  },
+  {
+    "name": "DailyBreakout",
+    "version": "1.0",
+    "description": "Daily breakout strategy placeholder",
+    "parameters": {},
+    "status": "inactive"
+  }
+]

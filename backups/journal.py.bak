@@ -1,0 +1,38 @@
+"""Trade journal for paper order executions."""
+import csv
+import os
+from datetime import datetime
+from typing import Dict
+
+from config import JOURNAL_CSV_PATH
+
+os.makedirs(os.path.dirname(JOURNAL_CSV_PATH), exist_ok=True)
+
+
+class TradeJournal:
+    FIELDNAMES = ["timestamp", "symbol", "side", "qty", "status", "order_id", "reason"]
+
+    def __init__(self, path: str = JOURNAL_CSV_PATH):
+        self.path = path
+        self._ensure_file()
+
+    def _ensure_file(self) -> None:
+        if not os.path.exists(self.path):
+            with open(self.path, "w", newline="", encoding="utf-8") as file:
+                writer = csv.DictWriter(file, fieldnames=self.FIELDNAMES)
+                writer.writeheader()
+
+    def log_trade(self, symbol: str, side: str, qty: int, status: str, order_id: str, reason: str) -> None:
+        row = {
+            "timestamp": datetime.utcnow().isoformat(),
+            "symbol": symbol,
+            "side": side,
+            "qty": qty,
+            "status": status,
+            "order_id": order_id,
+            "reason": reason,
+        }
+        with open(self.path, "a", newline="", encoding="utf-8") as file:
+            writer = csv.DictWriter(file, fieldnames=self.FIELDNAMES)
+            writer.writerow(row)
+        print(f"[journal] Logged trade: {row}")

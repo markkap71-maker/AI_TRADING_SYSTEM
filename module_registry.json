@@ -1,0 +1,1003 @@
+{
+  "root": "C:\\Users\\MARKK\\OneDrive\\\u05e9\u05d5\u05dc\u05d7\u05df \u05d4\u05e2\u05d1\u05d5\u05d3\u05d4\\AI_TRADING_SYSTEM",
+  "generated_at": "2026-05-29T09:32:59.587080Z",
+  "registry": [
+    {
+      "path": "analytics.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "collections",
+        "comparison_engine",
+        "database",
+        "datetime",
+        "json",
+        "logging",
+        "typing"
+      ],
+      "local_dependencies": [
+        "comparison_engine",
+        "database"
+      ],
+      "classes": [
+        "Analytics"
+      ],
+      "functions": [
+        "__init__",
+        "trades",
+        "symbol_stats",
+        "strategy_stats",
+        "order_stats",
+        "journal_stats",
+        "performance_report",
+        "strategy_performance",
+        "ticker_performance",
+        "time_of_day_performance",
+        "regime_performance",
+        "risk_distribution",
+        "missed_winner_analysis",
+        "filtered_loser_analysis",
+        "capital_efficiency",
+        "generate_report",
+        "_safe_float",
+        "_safe_avg",
+        "_win_rate",
+        "_profit_factor",
+        "_average_r",
+        "_expectancy",
+        "_max_drawdown",
+        "_sharpe_ratio",
+        "_avg_duration",
+        "_extract_hour"
+      ]
+    },
+    {
+      "path": "broker.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "alpaca.trading.client",
+        "config"
+      ],
+      "local_dependencies": [
+        "config"
+      ],
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "buy_test.py",
+      "owner": "testing",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "alpaca.trading.client",
+        "alpaca.trading.enums",
+        "alpaca.trading.requests",
+        "dotenv",
+        "os"
+      ],
+      "local_dependencies": [],
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "cancel_orders.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "alpaca.trading.client",
+        "dotenv",
+        "os"
+      ],
+      "local_dependencies": [],
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "comparison_engine.py",
+      "owner": "platform",
+      "status": "placeholder",
+      "syntax_ok": true,
+      "imports": [
+        "collections",
+        "database",
+        "json",
+        "typing"
+      ],
+      "local_dependencies": [
+        "database"
+      ],
+      "classes": [
+        "ComparisonEngine"
+      ],
+      "functions": [
+        "__init__",
+        "generate_report"
+      ]
+    },
+    {
+      "path": "config.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "dotenv",
+        "os"
+      ],
+      "local_dependencies": [],
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "critic_adapter.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "database",
+        "json",
+        "logging",
+        "logging_config",
+        "typing"
+      ],
+      "local_dependencies": [
+        "database"
+      ],
+      "classes": [
+        "CriticAdapter"
+      ],
+      "functions": [
+        "__init__",
+        "review_candidate",
+        "_run_checks",
+        "audit_strategy",
+        "_detect_potential_overfitting",
+        "_detect_data_leakage",
+        "_approve",
+        "_review",
+        "_reject"
+      ]
+    },
+    {
+      "path": "dashboard.py",
+      "owner": "platform",
+      "status": "compatibility_stub",
+      "syntax_ok": true,
+      "imports": [
+        "logging",
+        "typing"
+      ],
+      "local_dependencies": [],
+      "classes": [
+        "Dashboard"
+      ],
+      "functions": [
+        "__init__",
+        "update",
+        "render",
+        "start"
+      ]
+    },
+    {
+      "path": "database.py",
+      "owner": "platform",
+      "status": "placeholder",
+      "syntax_ok": true,
+      "imports": [
+        "config",
+        "os",
+        "sqlite3",
+        "typing"
+      ],
+      "local_dependencies": [
+        "config"
+      ],
+      "classes": [
+        "DatabaseManager"
+      ],
+      "functions": [
+        "__init__",
+        "_initialize_schema",
+        "_ensure_columns",
+        "insert",
+        "insert_trade",
+        "update_trade",
+        "query",
+        "close"
+      ]
+    },
+    {
+      "path": "execution.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "alpaca.trading.client",
+        "alpaca.trading.enums",
+        "alpaca.trading.requests",
+        "config",
+        "dataclasses",
+        "logging",
+        "typing",
+        "uuid"
+      ],
+      "local_dependencies": [
+        "config",
+        "dataclasses"
+      ],
+      "classes": [
+        "OrderResult",
+        "ExecutionEngine"
+      ],
+      "functions": [
+        "_generate_id",
+        "__init__",
+        "submit_order",
+        "exit_position",
+        "cancel_order"
+      ]
+    },
+    {
+      "path": "experiment_lab.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "config",
+        "dataclasses",
+        "datetime",
+        "json",
+        "os",
+        "typing",
+        "uuid"
+      ],
+      "local_dependencies": [
+        "config",
+        "dataclasses"
+      ],
+      "classes": [
+        "ExperimentRecord",
+        "ExperimentLab"
+      ],
+      "functions": [
+        "__init__",
+        "_ensure_file",
+        "_load_experiments",
+        "_save_experiments",
+        "propose_experiment",
+        "update_experiment",
+        "get_experiment",
+        "list_experiments"
+      ]
+    },
+    {
+      "path": "failure_intelligence.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "collections",
+        "typing"
+      ],
+      "local_dependencies": [],
+      "classes": [
+        "FailureIntelligence"
+      ],
+      "functions": [
+        "classify_trade",
+        "build_failure_report"
+      ]
+    },
+    {
+      "path": "hermes.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "analytics",
+        "critic_adapter",
+        "dataclasses",
+        "datetime",
+        "experiment_lab",
+        "failure_intelligence",
+        "journal",
+        "json",
+        "knowledge_graph",
+        "lifecycle_engine",
+        "logging",
+        "logging_config",
+        "replay_validation",
+        "reporting",
+        "strategy_registry",
+        "typing",
+        "uuid"
+      ],
+      "local_dependencies": [
+        "analytics",
+        "critic_adapter",
+        "dataclasses",
+        "experiment_lab",
+        "failure_intelligence",
+        "journal",
+        "knowledge_graph",
+        "lifecycle_engine",
+        "strategy_registry"
+      ],
+      "classes": [
+        "HermesProposal",
+        "HermesAnalyzer"
+      ],
+      "functions": [
+        "__init__",
+        "discover_weaknesses",
+        "evaluate_strategy",
+        "generate_proposals",
+        "run_research_cycle",
+        "_audit_active_strategies",
+        "_run_replay_validations",
+        "_create_experiments_from_proposals",
+        "_register_graph_entries",
+        "_proposal"
+      ]
+    },
+    {
+      "path": "journal.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "config",
+        "csv",
+        "database",
+        "dataclasses",
+        "datetime",
+        "json",
+        "os",
+        "typing",
+        "uuid"
+      ],
+      "local_dependencies": [
+        "config",
+        "database",
+        "dataclasses"
+      ],
+      "classes": [
+        "TradeRecord",
+        "TradeJournal"
+      ],
+      "functions": [
+        "to_csv_row",
+        "to_db_record",
+        "__init__",
+        "_ensure_file",
+        "_migrate_row",
+        "_format_timestamp",
+        "log_trade",
+        "get_trade",
+        "query_trades",
+        "update_trade",
+        "_rewrite_csv_with_trade_update",
+        "log_entry",
+        "finalize_trade",
+        "close"
+      ]
+    },
+    {
+      "path": "knowledge_graph.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "config",
+        "json",
+        "os",
+        "typing"
+      ],
+      "local_dependencies": [
+        "config"
+      ],
+      "classes": [
+        "KnowledgeGraph"
+      ],
+      "functions": [
+        "__init__",
+        "_ensure_file",
+        "_load_graph",
+        "_save_graph",
+        "add_node",
+        "add_edge",
+        "find_related",
+        "query_nodes"
+      ]
+    },
+    {
+      "path": "lifecycle_engine.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "datetime",
+        "typing"
+      ],
+      "local_dependencies": [],
+      "classes": [
+        "LifecycleEngine"
+      ],
+      "functions": [
+        "__init__",
+        "record_stage",
+        "last_state",
+        "readiness_report"
+      ]
+    },
+    {
+      "path": "logging_config.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "config",
+        "logging",
+        "logging.handlers"
+      ],
+      "local_dependencies": [
+        "config"
+      ],
+      "classes": [],
+      "functions": [
+        "configure_logging"
+      ]
+    },
+    {
+      "path": "main.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "critic_adapter",
+        "datetime",
+        "journal",
+        "logging",
+        "logging_config",
+        "orders",
+        "risk",
+        "risk_tracker",
+        "scanner",
+        "strategy",
+        "strategy_registry",
+        "typing",
+        "uuid"
+      ],
+      "local_dependencies": [
+        "critic_adapter",
+        "journal",
+        "orders",
+        "risk",
+        "risk_tracker",
+        "scanner",
+        "strategy",
+        "strategy_registry"
+      ],
+      "classes": [],
+      "functions": [
+        "select_best_candidate",
+        "main"
+      ]
+    },
+    {
+      "path": "market_stream.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "alpaca.data.live",
+        "config",
+        "logging",
+        "os",
+        "threading",
+        "time",
+        "typing"
+      ],
+      "local_dependencies": [
+        "config",
+        "threading",
+        "time"
+      ],
+      "classes": [
+        "MarketStream"
+      ],
+      "functions": [
+        "_default_handler",
+        "__init__",
+        "start",
+        "stop",
+        "_start_alpaca_stream",
+        "_start_emulated_stream",
+        "_poll_loop"
+      ]
+    },
+    {
+      "path": "market_test.py",
+      "owner": "testing",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "alpaca.data.historical",
+        "alpaca.data.requests",
+        "alpaca.data.timeframe",
+        "datetime",
+        "dotenv",
+        "os"
+      ],
+      "local_dependencies": [],
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "orchestrator.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "analytics",
+        "dashboard",
+        "execution",
+        "journal",
+        "logging",
+        "market_stream",
+        "risk",
+        "scoring",
+        "typing"
+      ],
+      "local_dependencies": [
+        "analytics",
+        "dashboard",
+        "execution",
+        "journal",
+        "market_stream",
+        "risk",
+        "scoring"
+      ],
+      "classes": [
+        "HermesOrchestrator"
+      ],
+      "functions": [
+        "__init__",
+        "start",
+        "stop",
+        "handle_tick",
+        "summary"
+      ]
+    },
+    {
+      "path": "orders.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "alpaca.trading.client",
+        "alpaca.trading.enums",
+        "alpaca.trading.requests",
+        "config",
+        "dotenv",
+        "os",
+        "typing",
+        "uuid"
+      ],
+      "local_dependencies": [
+        "config"
+      ],
+      "classes": [
+        "OrderExecutor"
+      ],
+      "functions": [
+        "_format_timestamp",
+        "__init__",
+        "buy_market"
+      ]
+    },
+    {
+      "path": "positions.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "alpaca.trading.client",
+        "dotenv",
+        "os",
+        "traceback"
+      ],
+      "local_dependencies": [
+        "traceback"
+      ],
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "replay.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "argparse",
+        "csv",
+        "datetime",
+        "time",
+        "typing"
+      ],
+      "local_dependencies": [
+        "argparse",
+        "time"
+      ],
+      "classes": [
+        "MarketReplay"
+      ],
+      "functions": [
+        "__init__",
+        "replay",
+        "print_event"
+      ]
+    },
+    {
+      "path": "replay_engine.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "database",
+        "json",
+        "scoring",
+        "typing"
+      ],
+      "local_dependencies": [
+        "database",
+        "scoring"
+      ],
+      "classes": [
+        "ReplayEngine"
+      ],
+      "functions": [
+        "__init__",
+        "load_trades",
+        "_extract_candidate",
+        "compare_with_scorer"
+      ]
+    },
+    {
+      "path": "replay_validation.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "database",
+        "dataclasses",
+        "logging",
+        "logging_config",
+        "replay_engine",
+        "typing"
+      ],
+      "local_dependencies": [
+        "database",
+        "dataclasses"
+      ],
+      "classes": [
+        "ReplayValidationResult",
+        "ReplayValidationEngine"
+      ],
+      "functions": [
+        "__init__",
+        "evaluate_filter",
+        "compare_strategy",
+        "review_hypothesis",
+        "_safe_float"
+      ]
+    },
+    {
+      "path": "reporting.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "config",
+        "datetime",
+        "json",
+        "os",
+        "typing"
+      ],
+      "local_dependencies": [
+        "config"
+      ],
+      "classes": [
+        "ReportArchive"
+      ],
+      "functions": [
+        "__init__",
+        "_ensure_file",
+        "_load_reports",
+        "_save_reports",
+        "archive_report",
+        "list_reports"
+      ]
+    },
+    {
+      "path": "risk.py",
+      "owner": "platform",
+      "status": "placeholder",
+      "syntax_ok": true,
+      "imports": [],
+      "local_dependencies": [],
+      "classes": [
+        "RiskEngine"
+      ],
+      "functions": [
+        "choose_quantity",
+        "allow_live_orders",
+        "summary"
+      ]
+    },
+    {
+      "path": "risk_tracker.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "collections",
+        "database",
+        "typing"
+      ],
+      "local_dependencies": [
+        "database"
+      ],
+      "classes": [
+        "RiskTracker"
+      ],
+      "functions": [
+        "__init__",
+        "find_duplicate_orders",
+        "max_orders_per_run",
+        "can_execute"
+      ]
+    },
+    {
+      "path": "run_positions.py",
+      "owner": "platform",
+      "status": "placeholder",
+      "syntax_ok": true,
+      "imports": [],
+      "local_dependencies": [],
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "run_scanner.py",
+      "owner": "platform",
+      "status": "placeholder",
+      "syntax_ok": true,
+      "imports": [],
+      "local_dependencies": [],
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "scanner.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "alpaca.data.historical",
+        "alpaca.data.requests",
+        "config",
+        "datetime",
+        "dotenv",
+        "os",
+        "typing"
+      ],
+      "local_dependencies": [
+        "config"
+      ],
+      "classes": [],
+      "functions": [
+        "scan_symbols"
+      ]
+    },
+    {
+      "path": "scoring.py",
+      "owner": "platform",
+      "status": "compatibility_stub",
+      "syntax_ok": true,
+      "imports": [
+        "typing"
+      ],
+      "local_dependencies": [],
+      "classes": [
+        "AIScorer"
+      ],
+      "functions": [
+        "score_candidates",
+        "score"
+      ]
+    },
+    {
+      "path": "self_improve.py",
+      "owner": "platform",
+      "status": "placeholder",
+      "syntax_ok": true,
+      "imports": [
+        "analytics",
+        "scoring",
+        "typing"
+      ],
+      "local_dependencies": [
+        "analytics",
+        "scoring"
+      ],
+      "classes": [
+        "SelfImprover"
+      ],
+      "functions": [
+        "__init__",
+        "review",
+        "update_scoring"
+      ]
+    },
+    {
+      "path": "setup_project.py",
+      "owner": "platform",
+      "status": "placeholder",
+      "syntax_ok": true,
+      "imports": [
+        "pathlib"
+      ],
+      "local_dependencies": [],
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "startup_check.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "alpaca.data.historical",
+        "alpaca.data.requests",
+        "alpaca.trading.client",
+        "analytics",
+        "config",
+        "database",
+        "dataclasses",
+        "dotenv",
+        "journal",
+        "main",
+        "os",
+        "risk_tracker",
+        "strategy_registry",
+        "sys",
+        "typing"
+      ],
+      "local_dependencies": [
+        "analytics",
+        "config",
+        "database",
+        "dataclasses",
+        "journal",
+        "main",
+        "risk_tracker",
+        "strategy_registry"
+      ],
+      "classes": [
+        "CheckResult"
+      ],
+      "functions": [
+        "record",
+        "check_environment",
+        "check_config_import",
+        "check_alpaca_connection",
+        "check_database_connection",
+        "check_strategy_registration",
+        "check_journal_availability",
+        "check_analytics_availability",
+        "check_risk_engine_availability",
+        "check_main_import",
+        "run_checks",
+        "summarize",
+        "main"
+      ]
+    },
+    {
+      "path": "stats.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "typing"
+      ],
+      "local_dependencies": [],
+      "classes": [],
+      "functions": [
+        "compute_statistics"
+      ]
+    },
+    {
+      "path": "strategy.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "__future__",
+        "abc",
+        "typing"
+      ],
+      "local_dependencies": [
+        "__future__",
+        "abc"
+      ],
+      "classes": [
+        "Strategy",
+        "OpeningMomentumStrategy",
+        "StrategyFactory"
+      ],
+      "functions": [
+        "__init__",
+        "identifier",
+        "score_candidate",
+        "score_candidates",
+        "score_candidate",
+        "create_from_definition"
+      ]
+    },
+    {
+      "path": "strategy_registry.py",
+      "owner": "platform",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "config",
+        "dataclasses",
+        "json",
+        "pathlib",
+        "typing"
+      ],
+      "local_dependencies": [
+        "config",
+        "dataclasses"
+      ],
+      "classes": [
+        "StrategyDefinition",
+        "StrategyRegistry"
+      ],
+      "functions": [
+        "identifier",
+        "active",
+        "__init__",
+        "_load_definitions",
+        "all_definitions",
+        "active_definitions",
+        "find",
+        "default_strategy",
+        "save",
+        "register_change",
+        "record_performance",
+        "record_validation_result",
+        "_serialize_definition"
+      ]
+    },
+    {
+      "path": "test.py",
+      "owner": "testing",
+      "status": "active",
+      "syntax_ok": true,
+      "imports": [
+        "alpaca.trading.client",
+        "dotenv",
+        "os"
+      ],
+      "local_dependencies": [],
+      "classes": [],
+      "functions": []
+    }
+  ]
+}
